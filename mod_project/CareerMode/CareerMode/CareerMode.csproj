@@ -1,0 +1,117 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>CareerMode</AssemblyName>
+    <RootNamespace>CareerMode</RootNamespace>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Deterministic>true</Deterministic>
+    <DebugType>portable</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <!-- Lets Rider/dotnet build net48 on any OS without a Windows targeting pack -->
+    <RestorePackagesPath />
+  </PropertyGroup>
+
+  <!-- Local settings: copy env.props.example to env.props (git-ignored) -->
+  <Import Project="env.props" Condition="Exists('env.props')" />
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>..\Dependencies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\Dependencies\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\Dependencies\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>..\Dependencies\UniTask.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <!-- Copy the real UITools.dll from your game's Mods\UITools folder into Dependencies\ -->
+    <Reference Include="UITools">
+      <HintPath>..\Dependencies\UITools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <!-- Copy CompositeParts.dll from your game's Mods\CompositeParts folder (or its build output) into Dependencies\ -->
+    <Reference Include="CompositeParts">
+      <HintPath>..\Dependencies\CompositeParts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>..\Dependencies\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\Dependencies\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\Dependencies\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\Dependencies\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>..\Dependencies\UnityEngine.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\Dependencies\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Built-in defaults, used when Data\ or Blueprints\ files are not next to the DLL -->
+  <ItemGroup>
+    <EmbeddedResource Include="Data\career_tech_tree.json" LogicalName="career_tech_tree.json" />
+    <EmbeddedResource Include="Data\part_aliases.json" LogicalName="part_aliases.json" />
+    <EmbeddedResource Include="Blueprints\sci_thermometer.bp" LogicalName="sci_thermometer.bp" />
+    <EmbeddedResource Include="Blueprints\sci_barometer_pod.bp" LogicalName="sci_barometer_pod.bp" />
+    <EmbeddedResource Include="Blueprints\sci_magnetometer.bp" LogicalName="sci_magnetometer.bp" />
+    <EmbeddedResource Include="Blueprints\sci_surface_drill.bp" LogicalName="sci_surface_drill.bp" />
+    <EmbeddedResource Include="Blueprints\sci_materials_bay.bp" LogicalName="sci_materials_bay.bp" />
+    <EmbeddedResource Include="Blueprints\sci_deep_scanner.bp" LogicalName="sci_deep_scanner.bp" />
+  </ItemGroup>
+
+  <!-- Data & Blueprint files travel with the DLL into the mod folder -->
+  <ItemGroup>
+    <None Include="Data\**\*" CopyToOutputDirectory="PreserveNewest" LinkBase="Data" />
+    <None Include="Blueprints\**\*" CopyToOutputDirectory="PreserveNewest" LinkBase="Blueprints" />
+  </ItemGroup>
+
+  <!--
+    After every build: assemble <ModsFolder>\CareerMode\CareerMode.dll (+ Data\ & Blueprints\).
+    The SFS loader requires the folder name and the DLL name to match.
+    Set ModsFolder in env.props. Skipped silently if it is not set.
+  -->
+  <Target Name="DeployMod" AfterTargets="Build" Condition="'$(ModsFolder)' != ''">
+    <PropertyGroup>
+      <DeployDir>$(ModsFolder)\CareerMode</DeployDir>
+    </PropertyGroup>
+    <ItemGroup>
+      <DeployData Include="$(MSBuildProjectDirectory)\Data\**\*" />
+      <DeployBlueprints Include="$(MSBuildProjectDirectory)\Blueprints\**\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(DeployDir);$(DeployDir)\Data;$(DeployDir)\Blueprints" />
+    <Copy SourceFiles="$(OutputPath)CareerMode.dll" DestinationFolder="$(DeployDir)" />
+    <Copy SourceFiles="$(OutputPath)CareerMode.pdb" DestinationFolder="$(DeployDir)" Condition="Exists('$(OutputPath)CareerMode.pdb')" />
+    <Copy SourceFiles="@(DeployData)" DestinationFiles="@(DeployData->'$(DeployDir)\Data\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(DeployBlueprints)" DestinationFiles="@(DeployBlueprints->'$(DeployDir)\Blueprints\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Message Importance="high" Text="Deployed CareerMode to $(DeployDir)" />
+  </Target>
+
+</Project>

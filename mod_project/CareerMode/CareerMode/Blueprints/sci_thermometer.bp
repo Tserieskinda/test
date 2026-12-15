@@ -1,0 +1,137 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 10.8100014
+      },
+      "o": {
+        "x": 0.02,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Strut 3",
+        "color_a": "6E6E6E"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 11.1
+      },
+      "o": {
+        "x": 0.0128,
+        "y": 8.9,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "ED4D4D"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 10.8300018
+      },
+      "o": {
+        "x": 0.0128,
+        "y": 10.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "5EED4D"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 10.9300022
+      },
+      "o": {
+        "x": 0.0128,
+        "y": 10.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "ECEF68"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 11.0300026
+      },
+      "o": {
+        "x": 0.0128,
+        "y": 7.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "EFAD68"
+      }
+    }
+  ],
+  "stages": [],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

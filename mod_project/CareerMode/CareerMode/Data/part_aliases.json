@@ -1,0 +1,84 @@
+{
+  "Base@4": ["Base_0_0", "@width:Base:4"],
+  "Base@5": ["Base_0_1", "@width:Base:5"],
+  "Base@6": ["Base_0_2", "@width:Base:6"],
+
+  "Capsule": ["CapsuleNew", "Capsule", "Crew_New"],
+
+  "Cone Round@3": ["Cone Round_0_0", "@width:Cone Round:3"],
+  "Cone Round@4": ["Cone Round_0_1", "@width:Cone Round:4"],
+
+  "Cone Side@2": ["Cone Side_0_0", "@width:Cone Side:2"],
+  "Cone Side@3": ["Cone Side_0_1", "@width:Cone Side:3"],
+  "Cone Side@4": ["Cone Side_0_2", "@width:Cone Side:4"],
+
+  "Cone@2": ["Cone_0_0", "@width:Cone:2"],
+  "Cone@3": ["Cone_0_1", "@width:Cone:3"],
+  "Cone@4": ["Cone_0_2", "Cone_0_3", "@width:Cone:4"],
+
+  "Docking Port@0.95": ["Docking Port_0_0", "@width:Docking Port:0.95"],
+  "Docking Port@2": ["Docking Port_0_1", "@width:Docking Port:2"],
+  "Docking Port@3": ["Docking Port_0_2", "@width:Docking Port:3"],
+
+  "Fairing Cone Round@2": ["Fairing Cone Round_0_0", "@width:Fairing Cone Round:2"],
+  "Fairing Cone Round@3": ["Fairing Cone Round_0_1", "@width:Fairing Cone Round:3"],
+  "Fairing Cone Round@4": ["Fairing Cone Round_0_2", "@width:Fairing Cone Round:4", "@width:Fairing Cone:4"],
+  "Fairing Cone Round@5": ["Fairing Cone Round_0_3", "@width:Fairing Cone Round:5", "@width:Fairing Cone:5"],
+  "Fairing Cone Round@6": ["Fairing Cone Round_0_4", "@width:Fairing Cone Round:6", "@width:Fairing Cone:6"],
+  "Fairing Cone Round@7": ["Fairing Cone Round_0_5", "@width:Fairing Cone Round:7", "@width:Fairing Cone:7"],
+
+  "Fairing Cone@2": ["Fairing Cone_0_0", "@width:Fairing Cone:2"],
+  "Fairing Cone@3": ["Fairing Cone_0_1", "@width:Fairing Cone:3"],
+
+  "Fairing@2": ["@width:Fairing:2"],
+  "Fairing@3": ["@width:Fairing:3"],
+  "Fairing@4": ["@width:Fairing:4"],
+  "Fairing@5": ["@width:Fairing:5"],
+  "Fairing@6": ["@width:Fairing:6"],
+  "Fairing@7": ["@width:Fairing:7"],
+
+  "Fuel Tank@4": ["Fuel Tank_0_0", "Fuel Tank_0_1", "Fuel Tank_0_2", "Fuel Tank_0_3", "@group:Fuel Tank:0"],
+  "Fuel Tank@6": ["Fuel Tank_1_0", "Fuel Tank_1_1", "Fuel Tank_1_2", "Fuel Tank_1_3", "Fuel Tank_1_4", "@group:Fuel Tank:1"],
+  "Fuel Tank@8": ["Fuel Tank_2_0", "Fuel Tank_2_1", "Fuel Tank_2_2", "Fuel Tank_2_3", "Fuel Tank_2_4", "@group:Fuel Tank:2"],
+  "Fuel Tank@10": ["Fuel Tank_3_0", "Fuel Tank_3_1", "Fuel Tank_3_2", "Fuel Tank_3_3", "Fuel Tank_3_4", "@group:Fuel Tank:3"],
+  "Fuel Tank@12": ["Fuel Tank_4_0", "Fuel Tank_4_1", "Fuel Tank_4_2", "Fuel Tank_4_3", "Fuel Tank_4_4", "@group:Fuel Tank:4"],
+
+  "Heat Shield Hollow@4": ["Heat Shield Hollow_0_0", "@width:Heat Shield Hollow:4"],
+  "Heat Shield Hollow@5": ["Heat Shield Hollow_0_1", "@width:Heat Shield Hollow:5"],
+  "Heat Shield Hollow@6": ["Heat Shield Hollow_0_2", "@width:Heat Shield Hollow:6"],
+
+  "Heat Shield@2": ["Heat Shield_0_0", "@width:Heat Shield:2"],
+  "Heat Shield@3": ["Heat Shield_0_1", "@width:Heat Shield:3"],
+  "Heat Shield@4": ["Heat Shield_0_2", "@width:Heat Shield:4"],
+  "Heat Shield@5": ["Heat Shield_0_3", "@width:Heat Shield:5"],
+  "Heat Shield@6": ["Heat Shield_0_4", "@width:Heat Shield:6"],
+
+  "Separator@2": ["Separator_0_0", "@width:Separator:2"],
+  "Separator@3": ["Separator_0_1", "@width:Separator:3"],
+  "Separator@4": ["Separator_0_2", "@width:Separator:4"],
+  "Separator@5": ["Separator_0_3", "@width:Separator:5"],
+  "Separator@6": ["Separator_0_4", "@width:Separator:6"],
+
+  "Separator New@2": ["Separator New_0_0", "@width:Separator New:2", "Separator_0_0", "@width:Separator:2"],
+  "Separator New@3": ["Separator New_0_1", "@width:Separator New:3", "Separator_0_1", "@width:Separator:3"],
+  "Separator New@4": ["Separator New_0_2", "@width:Separator New:4", "Separator_0_2", "@width:Separator:4"],
+  "Separator New@5": ["Separator New_0_3", "@width:Separator New:5", "Separator_0_3", "@width:Separator:5"],
+  "Separator New@6": ["Separator New_0_4", "@width:Separator New:6", "Separator_0_4", "@width:Separator:6"],
+
+  "Side Fuselage@2.5": ["Side Fuselage_0_0", "@width:Side Fuselage:2.5"],
+  "Side Fuselage@3.5": ["Side Fuselage_0_1", "@width:Side Fuselage:3.5"],
+
+  "Small Probe": ["Probe"],
+
+  "Strut": ["Strut"],
+  "Strut 2": ["Strut 2"],
+
+  "Astronaut": ["Astronaut_0_0", "Astronaut"],
+  "Astronaut Backpack Docking Port": ["Astronaut Backpack Docking Port_0_0", "Astronaut Backpack Docking Port"],
+  "Astronaut Bottom Docking Port": ["Astronaut Bottom Docking Port_0_0", "Astronaut Bottom Docking Port"],
+
+  "Crew Seat": ["Crew Seat_0_0", "Crew Seat", "__optional"],
+  "Lander Can": ["Lander Can_0_0", "Test_0_0", "Test", "Lander Can", "__optional"],
+  "Fuel Pipe": ["__ignore"],
+  "Fuel Pipe Corner": ["__ignore"]
+}

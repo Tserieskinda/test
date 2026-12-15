@@ -1,0 +1,2056 @@
+{
+ "format": "sfs-career-tech-tree",
+ "elements": [
+  {
+   "name_ID": "Starting [Free]",
+   "parent_Name_ID": "",
+   "anchor": {
+    "x": 0,
+    "y": 1588
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Python Booster",
+     "name": "Python S2 Booster",
+     "cost_k": 2.8
+    },
+    {
+     "id": "Capsule",
+     "name": "Capsule",
+     "cost_k": 6.5
+    },
+    {
+     "id": "Parachute",
+     "name": "Parachute",
+     "cost_k": 1.2
+    },
+    {
+     "id": "cp_sci_thermometer",
+     "name": "Thermometer",
+     "cost_k": 0
+    }
+   ],
+   "science_cost": 0
+  },
+  {
+   "name_ID": "Basic Parts",
+   "parent_Name_ID": "Starting [Free]",
+   "anchor": {
+    "x": 0,
+    "y": 1409
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Probe",
+     "name": "Probe",
+     "cost_k": 3.5
+    },
+    {
+     "id": "Hornet Engine",
+     "name": "Hornet RTD Engine",
+     "cost_k": 5
+    },
+    {
+     "id": "Fuel Tank@4",
+     "name": "Fuel Tank 4m",
+     "cost_k": 3.2
+    }
+   ],
+   "science_cost": 14
+  },
+  {
+   "name_ID": "Basic Engineering",
+   "parent_Name_ID": "Starting [Free]",
+   "anchor": {
+    "x": 205,
+    "y": 1409
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator New@2",
+     "name": "Stage Separator 4m",
+     "cost_k": 1.6
+    },
+    {
+     "id": "A Separator",
+     "name": "Stage Separator",
+     "cost_k": 1.8
+    },
+    {
+     "id": "R Separator",
+     "name": "Stage Separator",
+     "cost_k": 1.5
+    }
+   ],
+   "science_cost": 14
+  },
+  {
+   "name_ID": "Survival",
+   "parent_Name_ID": "Basic Parts",
+   "anchor": {
+    "x": 615,
+    "y": 1207
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Basic Engineering"
+   ],
+   "parts": [
+    {
+     "id": "Parachute Side",
+     "name": "Parachute",
+     "cost_k": 1.4
+    },
+    {
+     "id": "RA Retro",
+     "name": "Retro Pack",
+     "cost_k": 2.4
+    },
+    {
+     "id": "Heat Shield@2",
+     "name": "Heat Shield 4m",
+     "cost_k": 2
+    },
+    {
+     "id": "Astronaut",
+     "name": "Astronaut",
+     "cost_k": 4
+    },
+    {
+     "id": "Crew Seat",
+     "name": "Crew Seat",
+     "cost_k": 3.5
+    }
+   ],
+   "science_cost": 55
+  },
+  {
+   "name_ID": "Standard Rockets",
+   "parent_Name_ID": "Basic Parts",
+   "anchor": {
+    "x": 820,
+    "y": 1207
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Basic Engineering"
+   ],
+   "parts": [
+    {
+     "id": "Sparrow Engine",
+     "name": "Sparrow SX Engine",
+     "cost_k": 6.8
+    },
+    {
+     "id": "Kinglet Engine",
+     "name": "Kinglet K5 Engine",
+     "cost_k": 9.5
+    },
+    {
+     "id": "Pegasus Booster",
+     "name": "Pegasus A8 Booster",
+     "cost_k": 4.5
+    }
+   ],
+   "science_cost": 70
+  },
+  {
+   "name_ID": "Aero Basic",
+   "parent_Name_ID": "Basic Engineering",
+   "anchor": {
+    "x": 1230,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Cone Side@2",
+     "name": "Aerodynamic Nose Cone 4m",
+     "cost_k": 1.5
+    },
+    {
+     "id": "Cone Small",
+     "name": "Aerodynamic Nose Cone 2m",
+     "cost_k": 0.9
+    },
+    {
+     "id": "Cone Small Side",
+     "name": "Aerodynamic Nose Cone 2m",
+     "cost_k": 0.9
+    }
+   ],
+   "science_cost": 45
+  },
+  {
+   "name_ID": "Landing",
+   "parent_Name_ID": "Survival",
+   "anchor": {
+    "x": 820,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Landing Leg Big",
+     "name": "Landing Leg",
+     "cost_k": 3.6
+    },
+    {
+     "id": "Landing Leg",
+     "name": "Landing Leg",
+     "cost_k": 2
+    },
+    {
+     "id": "Lander Can",
+     "name": "Lander Can",
+     "cost_k": 7.5
+    }
+   ],
+   "science_cost": 140
+  },
+  {
+   "name_ID": "Electric",
+   "parent_Name_ID": "Survival",
+   "anchor": {
+    "x": 1025,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Solar Array 2",
+     "name": "Solar Panel",
+     "cost_k": 3.5
+    },
+    {
+     "id": "Solar Array 3",
+     "name": "Solar Panel",
+     "cost_k": 5.5
+    }
+   ],
+   "science_cost": 130
+  },
+  {
+   "name_ID": "Wheels",
+   "parent_Name_ID": "Landing",
+   "anchor": {
+    "x": 1230,
+    "y": 803
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Electric"
+   ],
+   "parts": [
+    {
+     "id": "Wheel Big",
+     "name": "Rover Wheel",
+     "cost_k": 6.2
+    },
+    {
+     "id": "Wheel Medium",
+     "name": "Rover Wheel",
+     "cost_k": 3.8
+    }
+   ],
+   "science_cost": 310
+  },
+  {
+   "name_ID": "Structural",
+   "parent_Name_ID": "Basic Engineering",
+   "anchor": {
+    "x": 1435,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Strut 2",
+     "name": "Structural Part",
+     "cost_k": 1
+    },
+    {
+     "id": "Strut",
+     "name": "Structural Part",
+     "cost_k": 0.8
+    }
+   ],
+   "science_cost": 50
+  },
+  {
+   "name_ID": "Utility",
+   "parent_Name_ID": "Basic Engineering",
+   "anchor": {
+    "x": 1025,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "RCS V2",
+     "name": "RCS Thruster",
+     "cost_k": 2.6
+    },
+    {
+     "id": "RCS",
+     "name": "RCS Thruster",
+     "cost_k": 1.8
+    },
+    {
+     "id": "RCS Block",
+     "name": "RCS_Block",
+     "cost_k": 2
+    },
+    {
+     "id": "RCS Block V2",
+     "name": "RCS_Block_V2",
+     "cost_k": 2.8
+    },
+    {
+     "id": "Side Separator",
+     "name": "Side Separator",
+     "cost_k": 2.5
+    },
+    {
+     "id": "Astronaut Backpack Docking Port",
+     "name": "Astronaut Docking Port (Backpack)",
+     "cost_k": 1.8
+    },
+    {
+     "id": "Astronaut Bottom Docking Port",
+     "name": "Astronaut Docking Port (Bottom)",
+     "cost_k": 1.8
+    }
+   ],
+   "science_cost": 65
+  },
+  {
+   "name_ID": "Fuel Pipes",
+   "parent_Name_ID": "Structural",
+   "anchor": {
+    "x": 2460,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fuel Pipe Corner",
+     "name": "Fuel Pipe",
+     "cost_k": 1.2
+    },
+    {
+     "id": "Fuel Pipe",
+     "name": "Fuel Pipe",
+     "cost_k": 1
+    }
+   ],
+   "science_cost": 125
+  },
+  {
+   "name_ID": "Docking",
+   "parent_Name_ID": "Electric",
+   "anchor": {
+    "x": 1435,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Docking Port@0.95",
+     "name": "Docking Port 0.95m",
+     "cost_k": 2.8
+    },
+    {
+     "id": "Docking Port@2",
+     "name": "Docking Port 2m",
+     "cost_k": 5
+    },
+    {
+     "id": "Docking Port@3",
+     "name": "Docking Port 3m",
+     "cost_k": 8.5
+    }
+   ],
+   "science_cost": 500
+  },
+  {
+   "name_ID": "Mounts 6m",
+   "parent_Name_ID": "Basic Parts",
+   "anchor": {
+    "x": 0,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Base Small",
+     "name": "Fuel Tank Mount 6m",
+     "cost_k": 3
+    }
+   ],
+   "science_cost": 70
+  },
+  {
+   "name_ID": "Mounts 8m",
+   "parent_Name_ID": "Mounts 6m",
+   "anchor": {
+    "x": 0,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Base@4",
+     "name": "Fuel Tank Mount 8m",
+     "cost_k": 5
+    }
+   ],
+   "science_cost": 170
+  },
+  {
+   "name_ID": "Mounts 10m",
+   "parent_Name_ID": "Mounts 8m",
+   "anchor": {
+    "x": 0,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Base@5",
+     "name": "Fuel Tank Mount 10m",
+     "cost_k": 8
+    }
+   ],
+   "science_cost": 480
+  },
+  {
+   "name_ID": "Mounts 12m",
+   "parent_Name_ID": "Mounts 10m",
+   "anchor": {
+    "x": 0,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Base@6",
+     "name": "Fuel Tank Mount 12m",
+     "cost_k": 12.5
+    }
+   ],
+   "science_cost": 820
+  },
+  {
+   "name_ID": "Staging 4m",
+   "parent_Name_ID": "Basic Engineering",
+   "anchor": {
+    "x": 1640,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator@2",
+     "name": "Stage Separator 4m",
+     "cost_k": 1.6
+    }
+   ],
+   "science_cost": 45
+  },
+  {
+   "name_ID": "Staging 6m",
+   "parent_Name_ID": "Staging 4m",
+   "anchor": {
+    "x": 2665,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator@3",
+     "name": "Stage Separator 6m",
+     "cost_k": 2.8
+    },
+    {
+     "id": "Separator New@3",
+     "name": "Stage Separator 6m",
+     "cost_k": 2.8
+    }
+   ],
+   "science_cost": 115
+  },
+  {
+   "name_ID": "Staging 8m",
+   "parent_Name_ID": "Staging 6m",
+   "anchor": {
+    "x": 2870,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator@4",
+     "name": "Stage Separator 8m",
+     "cost_k": 4.8
+    },
+    {
+     "id": "Separator New@4",
+     "name": "Stage Separator 8m",
+     "cost_k": 4.8
+    }
+   ],
+   "science_cost": 340
+  },
+  {
+   "name_ID": "Staging 10m",
+   "parent_Name_ID": "Staging 8m",
+   "anchor": {
+    "x": 3075,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator@5",
+     "name": "Stage Separator 10m",
+     "cost_k": 7.6
+    },
+    {
+     "id": "Separator New@5",
+     "name": "Stage Separator 10m",
+     "cost_k": 7.6
+    }
+   ],
+   "science_cost": 560
+  },
+  {
+   "name_ID": "Staging 12m",
+   "parent_Name_ID": "Staging 10m",
+   "anchor": {
+    "x": 3075,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Separator@6",
+     "name": "Stage Separator 12m",
+     "cost_k": 11.5
+    },
+    {
+     "id": "Separator New@6",
+     "name": "Stage Separator 12m",
+     "cost_k": 11.5
+    }
+   ],
+   "science_cost": 920
+  },
+  {
+   "name_ID": "Fuel Tanks 6m",
+   "parent_Name_ID": "Basic Parts",
+   "anchor": {
+    "x": 205,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fuel Tank@6",
+     "name": "Fuel Tank 6m",
+     "cost_k": 6.8
+    }
+   ],
+   "science_cost": 80
+  },
+  {
+   "name_ID": "Fuel Tanks 8m",
+   "parent_Name_ID": "Fuel Tanks 6m",
+   "anchor": {
+    "x": 205,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fuel Tank@8",
+     "name": "Fuel Tank 8m",
+     "cost_k": 13.5
+    }
+   ],
+   "science_cost": 185
+  },
+  {
+   "name_ID": "Fuel Tanks 10m",
+   "parent_Name_ID": "Fuel Tanks 8m",
+   "anchor": {
+    "x": 205,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fuel Tank@10",
+     "name": "Fuel Tank 10m",
+     "cost_k": 24
+    }
+   ],
+   "science_cost": 540
+  },
+  {
+   "name_ID": "Fuel Tanks 12m",
+   "parent_Name_ID": "Fuel Tanks 10m",
+   "anchor": {
+    "x": 205,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fuel Tank@12",
+     "name": "Fuel Tank 12m",
+     "cost_k": 40
+    }
+   ],
+   "science_cost": 950
+  },
+  {
+   "name_ID": "Solid Fuel Boosters",
+   "parent_Name_ID": "Standard Rockets",
+   "anchor": {
+    "x": 1435,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Booster Tut 1",
+     "name": "Solid Rocket Booster",
+     "cost_k": 4.2
+    },
+    {
+     "id": "Booster Tut 3",
+     "name": "Solid Rocket Booster",
+     "cost_k": 6
+    }
+   ],
+   "science_cost": 130
+  },
+  {
+   "name_ID": "Boosters 1.5m",
+   "parent_Name_ID": "Solid Fuel Boosters",
+   "anchor": {
+    "x": 1845,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Basilisk Booster",
+     "name": "Basilisk A16 Booster",
+     "cost_k": 9.5
+    },
+    {
+     "id": "Manticore Booster",
+     "name": "Manticore A24 Booster",
+     "cost_k": 14
+    }
+   ],
+   "science_cost": 360
+  },
+  {
+   "name_ID": "Boosters 2m",
+   "parent_Name_ID": "Boosters 1.5m",
+   "anchor": {
+    "x": 2050,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Centaur Booster",
+     "name": "Centaur A48 Booster",
+     "cost_k": 24
+    },
+    {
+     "id": "Chimera Booster",
+     "name": "Chimera A96 Booster",
+     "cost_k": 38
+    },
+    {
+     "id": "Minotaur Booster",
+     "name": "Minotaur A32 Booster",
+     "cost_k": 18.5
+    }
+   ],
+   "science_cost": 680
+  },
+  {
+   "name_ID": "Boosters 3m",
+   "parent_Name_ID": "Boosters 2m",
+   "anchor": {
+    "x": 2050,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Behemoth Booster",
+     "name": "Behemoth NE180 Booster",
+     "cost_k": 62
+    },
+    {
+     "id": "Gargantua Booster",
+     "name": "Gargantua NE432 Booster",
+     "cost_k": 110
+    }
+   ],
+   "science_cost": 1250
+  },
+  {
+   "name_ID": "First Stage Engines I",
+   "parent_Name_ID": "Standard Rockets",
+   "anchor": {
+    "x": 1640,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Frontier Engine",
+     "name": "Frontier P2 Engine",
+     "cost_k": 18
+    }
+   ],
+   "science_cost": 160
+  },
+  {
+   "name_ID": "First Stage Engines II",
+   "parent_Name_ID": "First Stage Engines I",
+   "anchor": {
+    "x": 2050,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Engine Hawk",
+     "name": "Hawk 1D Engine",
+     "cost_k": 24
+    }
+   ],
+   "science_cost": 440
+  },
+  {
+   "name_ID": "First Stage Engines III",
+   "parent_Name_ID": "First Stage Engines II",
+   "anchor": {
+    "x": 2255,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Harrier Engine",
+     "name": "Harrier L8 Engine",
+     "cost_k": 38
+    }
+   ],
+   "science_cost": 780
+  },
+  {
+   "name_ID": "First Stage Engines IV",
+   "parent_Name_ID": "First Stage Engines III",
+   "anchor": {
+    "x": 2255,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Cerberus Engine",
+     "name": "Cerberus R18 Engine",
+     "cost_k": 62
+    }
+   ],
+   "science_cost": 1350
+  },
+  {
+   "name_ID": "First Stage Engines V",
+   "parent_Name_ID": "First Stage Engines IV",
+   "anchor": {
+    "x": 2255,
+    "y": 312
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Titan Engine",
+     "name": "Titan S1B Engine",
+     "cost_k": 95
+    }
+   ],
+   "science_cost": 2100
+  },
+  {
+   "name_ID": "Lander Engines",
+   "parent_Name_ID": "Landing",
+   "anchor": {
+    "x": 1025,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Martin Engine",
+     "name": "Martin LM Engine",
+     "cost_k": 11
+    }
+   ],
+   "science_cost": 340
+  },
+  {
+   "name_ID": "Vacuum Engines I",
+   "parent_Name_ID": "Lander Engines",
+   "anchor": {
+    "x": 1025,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Engine Kolibri",
+     "name": "Kolibri RF9 Engine",
+     "cost_k": 10
+    }
+   ],
+   "science_cost": 520
+  },
+  {
+   "name_ID": "Vacuum Engines II",
+   "parent_Name_ID": "Vacuum Engines I",
+   "anchor": {
+    "x": 1025,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Valiant Engine",
+     "name": "Valiant BV Engine",
+     "cost_k": 17.5
+    }
+   ],
+   "science_cost": 850
+  },
+  {
+   "name_ID": "Vacuum Engines III",
+   "parent_Name_ID": "Vacuum Engines II",
+   "anchor": {
+    "x": 1025,
+    "y": 312
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Double Valiant Engine",
+     "name": "Valiant BW Engine",
+     "cost_k": 32
+    }
+   ],
+   "science_cost": 1450
+  },
+  {
+   "name_ID": "Vacuum Engines IV",
+   "parent_Name_ID": "Vacuum Engines III",
+   "anchor": {
+    "x": 1025,
+    "y": 156
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Albatross Engine",
+     "name": "Albatross B4 Engine",
+     "cost_k": 56
+    }
+   ],
+   "science_cost": 2250
+  },
+  {
+   "name_ID": "Vacuum Engines V",
+   "parent_Name_ID": "Vacuum Engines IV",
+   "anchor": {
+    "x": 1025,
+    "y": 0
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Osprey Engine",
+     "name": "Osprey RD2 Engine",
+     "cost_k": 88
+    }
+   ],
+   "science_cost": 3200
+  },
+  {
+   "name_ID": "Ion Engines",
+   "parent_Name_ID": "Vacuum Engines IV",
+   "anchor": {
+    "x": 1230,
+    "y": 0
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Placeholder ION",
+     "name": "Ion Engine",
+     "cost_k": 125
+    }
+   ],
+   "science_cost": 4500,
+   "also_requires": [
+    "Electric"
+   ]
+  },
+  {
+   "name_ID": "Aero 4m",
+   "parent_Name_ID": "Aero Basic",
+   "anchor": {
+    "x": 2255,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Cone@2",
+     "name": "Aerodynamic Nose Cone 4m",
+     "cost_k": 1.8
+    }
+   ],
+   "science_cost": 95
+  },
+  {
+   "name_ID": "Aero 6m",
+   "parent_Name_ID": "Aero 4m",
+   "anchor": {
+    "x": 2460,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Cone Round@3",
+     "name": "Aerodynamic Nose Cone 6m",
+     "cost_k": 3.2
+    },
+    {
+     "id": "Cone Side@3",
+     "name": "Aerodynamic Nose Cone 6m",
+     "cost_k": 3
+    },
+    {
+     "id": "Cone@3",
+     "name": "Aerodynamic Nose Cone 6m",
+     "cost_k": 3.2
+    }
+   ],
+   "science_cost": 290
+  },
+  {
+   "name_ID": "Fuselage + Fairing 2.2m",
+   "parent_Name_ID": "Aero 4m",
+   "anchor": {
+    "x": 2665,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Side Fuselage@2.5",
+     "name": "Aerodynamic Fuselage 5m",
+     "cost_k": 2.6
+    },
+    {
+     "id": "Side Fuselage@3.5",
+     "name": "Aerodynamic Fuselage 7m",
+     "cost_k": 3.8
+    },
+    {
+     "id": "Fairing Cone Round@2",
+     "name": "Fairing 2.2m",
+     "cost_k": 2
+    },
+    {
+     "id": "Fairing Cone@2",
+     "name": "Fairing 2.2m",
+     "cost_k": 2
+    },
+    {
+     "id": "Fairing@2",
+     "name": "Fairing 2.2m",
+     "cost_k": 1.8
+    }
+   ],
+   "science_cost": 280
+  },
+  {
+   "name_ID": "Aero 8m",
+   "parent_Name_ID": "Aero 6m",
+   "anchor": {
+    "x": 2665,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Cone Round@4",
+     "name": "Aerodynamic Nose Cone 8m",
+     "cost_k": 5.2
+    },
+    {
+     "id": "Cone Side@4",
+     "name": "Aerodynamic Nose Cone 8m",
+     "cost_k": 4.8
+    },
+    {
+     "id": "Cone@4",
+     "name": "Aerodynamic Nose Cone 8m",
+     "cost_k": 5.2
+    }
+   ],
+   "science_cost": 510
+  },
+  {
+   "name_ID": "Fairings 6m",
+   "parent_Name_ID": "Fuselage + Fairing 2.2m",
+   "anchor": {
+    "x": 2870,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fairing Cone Round@3",
+     "name": "Fairing 6m",
+     "cost_k": 3.8
+    },
+    {
+     "id": "Fairing Cone@3",
+     "name": "Fairing 6m",
+     "cost_k": 3.8
+    },
+    {
+     "id": "Fairing@3",
+     "name": "Fairing 6m",
+     "cost_k": 3.4
+    }
+   ],
+   "science_cost": 460
+  },
+  {
+   "name_ID": "Fairings 8m",
+   "parent_Name_ID": "Fairings 6m",
+   "anchor": {
+    "x": 2870,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fairing Cone Round@4",
+     "name": "Fairing 8m",
+     "cost_k": 6.2
+    },
+    {
+     "id": "Fairing@4",
+     "name": "Fairing 8m",
+     "cost_k": 5.6
+    }
+   ],
+   "science_cost": 740
+  },
+  {
+   "name_ID": "Fairings 10m",
+   "parent_Name_ID": "Fairings 8m",
+   "anchor": {
+    "x": 2870,
+    "y": 312
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fairing Cone Round@5",
+     "name": "Fairing 10m",
+     "cost_k": 9.5
+    },
+    {
+     "id": "Fairing@5",
+     "name": "Fairing 10m",
+     "cost_k": 8.6
+    }
+   ],
+   "science_cost": 1150
+  },
+  {
+   "name_ID": "Fairings 12m",
+   "parent_Name_ID": "Fairings 10m",
+   "anchor": {
+    "x": 2870,
+    "y": 156
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fairing Cone Round@6",
+     "name": "Fairing 12m",
+     "cost_k": 14.5
+    },
+    {
+     "id": "Fairing@6",
+     "name": "Fairing 12m",
+     "cost_k": 13
+    }
+   ],
+   "science_cost": 1650
+  },
+  {
+   "name_ID": "Fairings 14m",
+   "parent_Name_ID": "Fairings 12m",
+   "anchor": {
+    "x": 2870,
+    "y": 0
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Fairing Cone Round@7",
+     "name": "Fairing 14m",
+     "cost_k": 21
+    },
+    {
+     "id": "Fairing@7",
+     "name": "Fairing 14m",
+     "cost_k": 19
+    }
+   ],
+   "science_cost": 2300
+  },
+  {
+   "name_ID": "Heat Shields 6m",
+   "parent_Name_ID": "Survival",
+   "anchor": {
+    "x": 1230,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Heat Shield@3",
+     "name": "Heat Shield 6m",
+     "cost_k": 3.8
+    }
+   ],
+   "science_cost": 120
+  },
+  {
+   "name_ID": "Heat Shields 8m",
+   "parent_Name_ID": "Heat Shields 6m",
+   "anchor": {
+    "x": 1640,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Heat Shield Hollow@4",
+     "name": "Heat Shield 8m",
+     "cost_k": 6.5
+    },
+    {
+     "id": "Heat Shield@4",
+     "name": "Heat Shield 8m",
+     "cost_k": 7
+    }
+   ],
+   "science_cost": 370
+  },
+  {
+   "name_ID": "Heat Shields 10m",
+   "parent_Name_ID": "Heat Shields 8m",
+   "anchor": {
+    "x": 1640,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Heat Shield Hollow@5",
+     "name": "Heat Shield 10m",
+     "cost_k": 11
+    },
+    {
+     "id": "Heat Shield@5",
+     "name": "Heat Shield 10m",
+     "cost_k": 11.5
+    }
+   ],
+   "science_cost": 620
+  },
+  {
+   "name_ID": "Heat Shields 12m",
+   "parent_Name_ID": "Heat Shields 10m",
+   "anchor": {
+    "x": 1640,
+    "y": 468
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "Heat Shield Hollow@6",
+     "name": "Heat Shield 12m",
+     "cost_k": 17
+    },
+    {
+     "id": "Heat Shield@6",
+     "name": "Heat Shield 12m",
+     "cost_k": 18
+    }
+   ],
+   "science_cost": 980
+  },
+  {
+   "name_ID": "Redstone/Atlas Tanks",
+   "parent_Name_ID": "Basic Parts",
+   "anchor": {
+    "x": 410,
+    "y": 1207
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "A Adapter",
+     "name": "Adapter",
+     "cost_k": 3.4
+    },
+    {
+     "id": "A Tank",
+     "name": "Fuel Tank",
+     "cost_k": 6.2
+    },
+    {
+     "id": "R Tank",
+     "name": "Fuel Tank",
+     "cost_k": 4.5
+    }
+   ],
+   "science_cost": 75
+  },
+  {
+   "name_ID": "Redstone/Atlas Mounts",
+   "parent_Name_ID": "Redstone/Atlas Tanks",
+   "anchor": {
+    "x": 410,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "A Bulkhead",
+     "name": "Adapter",
+     "cost_k": 3
+    },
+    {
+     "id": "R Fuselage",
+     "name": "Fuselage",
+     "cost_k": 2.6
+    }
+   ],
+   "science_cost": 135
+  },
+  {
+   "name_ID": "Redstone/Atlas Control",
+   "parent_Name_ID": "Redstone/Atlas Tanks",
+   "anchor": {
+    "x": 615,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "RA Capsule",
+     "name": "Capsule",
+     "cost_k": 8
+    }
+   ],
+   "science_cost": 150
+  },
+  {
+   "name_ID": "Redstone/Atlas Utility",
+   "parent_Name_ID": "Redstone/Atlas Control",
+   "anchor": {
+    "x": 615,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "RA LES",
+     "name": "Launch Escape System",
+     "cost_k": 4.2
+    }
+   ],
+   "science_cost": 340
+  },
+  {
+   "name_ID": "Redstone/Atlas Aero",
+   "parent_Name_ID": "Aero Basic",
+   "anchor": {
+    "x": 2050,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "A Left Cover",
+     "name": "Cover",
+     "cost_k": 1.8
+    },
+    {
+     "id": "A Base",
+     "name": "Engine Base",
+     "cost_k": 3.2
+    },
+    {
+     "id": "A Right Cover",
+     "name": "Side Cover",
+     "cost_k": 1.8
+    }
+   ],
+   "science_cost": 110
+  },
+  {
+   "name_ID": "Redstone/Atlas Engines I",
+   "parent_Name_ID": "Standard Rockets",
+   "anchor": {
+    "x": 1845,
+    "y": 1028
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "A Eng Center",
+     "name": "LR-105-5 Engine",
+     "cost_k": 20
+    }
+   ],
+   "science_cost": 145
+  },
+  {
+   "name_ID": "Redstone/Atlas Engines II",
+   "parent_Name_ID": "Redstone/Atlas Engines I",
+   "anchor": {
+    "x": 2255,
+    "y": 803
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "A Eng Side",
+     "name": "LR-89-5 Engine",
+     "cost_k": 26
+    }
+   ],
+   "science_cost": 420
+  },
+  {
+   "name_ID": "Redstone/Atlas Engines III",
+   "parent_Name_ID": "Redstone/Atlas Engines II",
+   "anchor": {
+    "x": 2460,
+    "y": 624
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "R Engine",
+     "name": "A-7 Engine",
+     "cost_k": 14
+    }
+   ],
+   "science_cost": 640
+  },
+  {
+   "name_ID": "Atmospheric Telemetry",
+   "parent_Name_ID": "Starting [Free]",
+   "anchor": {
+    "x": -205,
+    "y": 1409
+   },
+   "kind": "tile",
+   "parts": [
+    {
+     "id": "cp_sci_barometer_pod",
+     "name": "Barometric & Weather Sensor",
+     "cost_k": 3.2
+    }
+   ],
+   "science_cost": 10
+  },
+  {
+   "name_ID": "Orbital Magnetometry",
+   "parent_Name_ID": "Atmospheric Telemetry",
+   "anchor": {
+    "x": -205,
+    "y": 1207
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Basic Parts"
+   ],
+   "parts": [
+    {
+     "id": "cp_sci_magnetometer",
+     "name": "Orbital Magnetometer Boom",
+     "cost_k": 6.8
+    }
+   ],
+   "science_cost": 55
+  },
+  {
+   "name_ID": "Planetary Core Drilling",
+   "parent_Name_ID": "Orbital Magnetometry",
+   "anchor": {
+    "x": -205,
+    "y": 1028
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Landing"
+   ],
+   "parts": [
+    {
+     "id": "cp_sci_surface_drill",
+     "name": "Planetary Core Sampler",
+     "cost_k": 11.5
+    }
+   ],
+   "science_cost": 145
+  },
+  {
+   "name_ID": "Microgravity Laboratories",
+   "parent_Name_ID": "Planetary Core Drilling",
+   "anchor": {
+    "x": -205,
+    "y": 803
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Electric"
+   ],
+   "parts": [
+    {
+     "id": "cp_sci_materials_bay",
+     "name": "Microgravity Materials Lab",
+     "cost_k": 18
+    }
+   ],
+   "science_cost": 420
+  },
+  {
+   "name_ID": "Deep-Space Spectrometry",
+   "parent_Name_ID": "Microgravity Laboratories",
+   "anchor": {
+    "x": -205,
+    "y": 624
+   },
+   "kind": "tile",
+   "also_requires": [
+    "Docking"
+   ],
+   "parts": [
+    {
+     "id": "cp_sci_deep_scanner",
+     "name": "Deep-Space Spectrometer Array",
+     "cost_k": 28.5
+    }
+   ],
+   "science_cost": 780
+  }
+ ],
+ "economy": {
+  "difficulty": "Realistic",
+  "ascent_leo_mps": 4500,
+  "recovery_only": true,
+  "starting_funds_k": 200,
+  "repeat_fraction": 0.4,
+  "max_repeats": 4,
+  "vab_levels": [
+   {
+    "level": 1,
+    "name": "Starter Assembly Pad",
+    "max_parts": 10,
+    "upgrade_cost_k": 0
+   },
+   {
+    "level": 2,
+    "name": "Small Assembly Hangar",
+    "max_parts": 20,
+    "upgrade_cost_k": 250
+   },
+   {
+    "level": 3,
+    "name": "Orbital Integration Bay",
+    "max_parts": 35,
+    "upgrade_cost_k": 750
+   },
+   {
+    "level": 4,
+    "name": "Heavy Launch Complex",
+    "max_parts": 60,
+    "upgrade_cost_k": 2200
+   },
+   {
+    "level": 5,
+    "name": "Deep-Space Mega-VAB",
+    "max_parts": -1,
+    "upgrade_cost_k": 6000
+   }
+  ],
+  "recovery_refund": {
+   "at_space_center": 0.9,
+   "elsewhere_on_earth": 0.65,
+   "other_body": 0
+  },
+  "situation_mult": {
+   "landed": 1,
+   "lower_atmo": 1,
+   "upper_atmo": 1,
+   "suborbital": 1,
+   "flyby": 1,
+   "low_orbit": 1,
+   "high_orbit": 1
+  },
+  "repeatable_missions": {
+   "Career_Rep_Lunar_Orbit": {
+    "title": "Lunar Telemetry Return",
+    "description": "Orbit the Moon with an active pod and return safely to Earth.",
+    "planet": "Moon",
+    "situation": "orbit",
+    "reward_k": 140,
+    "max_repeats": 6,
+    "decay": 0.75
+   },
+   "Career_Rep_Lunar_Sample": {
+    "title": "Lunar Core Sample Contract",
+    "description": "Land on the Moon and return physical samples safely to Earth.",
+    "planet": "Moon",
+    "situation": "landed",
+    "reward_k": 220,
+    "max_repeats": 6,
+    "decay": 0.78
+   },
+   "Career_Rep_Mars_Orbit": {
+    "title": "Mars Orbital Survey Return",
+    "description": "Orbit Mars and return telemetry data safely to Earth.",
+    "planet": "Mars",
+    "situation": "orbit",
+    "reward_k": 360,
+    "max_repeats": 5,
+    "decay": 0.78
+   },
+   "Career_Rep_Mars_Sample": {
+    "title": "Mars Sample Return Contract",
+    "description": "Land on Mars and return Martian surface samples safely to Earth.",
+    "planet": "Mars",
+    "situation": "landed",
+    "reward_k": 580,
+    "max_repeats": 5,
+    "decay": 0.8
+   },
+   "Career_Rep_Venus_Atmo": {
+    "title": "Venus Aeroprobe Return",
+    "description": "Fly into Venusian orbit or upper atmosphere and return data safely to Earth.",
+    "planet": "Venus",
+    "situation": "orbit",
+    "reward_k": 340,
+    "max_repeats": 4,
+    "decay": 0.78
+   },
+   "Career_Rep_Ceres_Sample": {
+    "title": "Ceres Regolith Return",
+    "description": "Land on Ceres and return dwarf-planet samples safely to Earth.",
+    "planet": "Ceres",
+    "situation": "landed",
+    "reward_k": 640,
+    "max_repeats": 4,
+    "decay": 0.8
+   },
+   "Career_Rep_Europa_Survey": {
+    "title": "Europa Ice Survey Return",
+    "description": "Orbit Europa and return telemetry safely to Earth.",
+    "planet": "Europa",
+    "situation": "orbit",
+    "reward_k": 760,
+    "max_repeats": 4,
+    "decay": 0.82
+   },
+   "Career_Rep_Titan_Sample": {
+    "title": "Titan Hydrocarbon Return",
+    "description": "Land on Titan and return cryogenic samples safely to Earth.",
+    "planet": "Titan",
+    "situation": "landed",
+    "reward_k": 1050,
+    "max_repeats": 4,
+    "decay": 0.82
+   }
+  },
+  "challenge_rewards_k": {
+   "Liftoff_0": 15,
+   "Reach_10km": 22,
+   "Reach_30km": 35,
+   "Reach_Downrange": 40,
+   "Reach_Orbit": 85,
+   "Orbit_High": 110,
+   "Moon_Orbit": 160,
+   "Moon_Tour": 320,
+   "Asteroid_Crash": 140,
+   "Mars_Tour": 680,
+   "Venus_One_Way": 380,
+   "Venus_Landing": 950,
+   "Mercury_One_Way": 420,
+   "Mercury_Landing": 820,
+   "Land_Moon": 240,
+   "Land_Mars": 420,
+   "Land_Phobos": 300,
+   "Land_Deimos": 300,
+   "Land_Near_Earth_Asteroid": 220,
+   "Land_Ceres": 480,
+   "Land_Io": 680,
+   "Land_Europa": 720,
+   "Land_Ganymede": 650,
+   "Land_Callisto": 620,
+   "Land_Titan": 920,
+   "Land_Enceladus": 800,
+   "Land_Rhea": 760,
+   "Land_Iapetus": 820,
+   "Land_Dione": 750,
+   "Land_Tethys": 740,
+   "Land_Mimas": 730,
+   "Land_Pan": 720,
+   "Land_Miranda": 860,
+   "Land_Ariel": 880,
+   "Land_Umbriel": 880,
+   "Land_Titania": 920,
+   "Land_Oberon": 900,
+   "Land_Puck": 840,
+   "Land_Triton": 1050,
+   "Land_Proteus": 960,
+   "Land_Naiad": 940,
+   "Land_Pluto": 1200,
+   "Land_Charon": 1100,
+   "Land_Nix": 1020,
+   "Land_Hydra": 1020,
+   "Career_Earth_Lower_Atmo": 25,
+   "Career_Earth_Upper_Atmo": 40,
+   "Career_Moon_Flyby": 115,
+   "Career_Moon_Return": 280,
+   "Career_Mars_Flyby": 240,
+   "Career_Mars_Upper_Atmo": 260,
+   "Career_Mars_Lower_Atmo": 320,
+   "Career_Mars_Orbit_Return": 460,
+   "Career_Mars_Sample_Return": 720,
+   "Career_Venus_Atmo": 310,
+   "Career_Venus_Lower_Atmo": 450,
+   "Career_Venus_Orbit": 290,
+   "Career_Mercury_Orbit": 360,
+   "Career_Ceres_Orbit": 390,
+   "Career_Ceres_Return": 620,
+   "Career_Jupiter_Flyby": 410,
+   "Career_Jupiter_Upper_Atmo": 580,
+   "Career_Jupiter_Lower_Atmo": 850,
+   "Career_Jupiter_Orbit": 520,
+   "Career_Jovian_Moon_Orbit": 640,
+   "Career_Saturn_Orbit": 680,
+   "Career_Saturn_Upper_Atmo": 740,
+   "Career_Saturn_Lower_Atmo": 1050,
+   "Career_Titan_Orbit": 780,
+   "Career_Titan_Upper_Atmo": 820,
+   "Career_Titan_Lower_Atmo": 960,
+   "Career_Titan_Return": 1250,
+   "Career_Uranus_Orbit": 860,
+   "Career_Uranus_Upper_Atmo": 920,
+   "Career_Neptune_Orbit": 980,
+   "Career_Neptune_Upper_Atmo": 1080,
+   "Career_Pluto_Orbit": 1150,
+   "Career_Pluto_Return": 1650
+  },
+  "bodies": {
+   "Sun": {
+    "sci": {
+     "flyby": 180,
+     "low_orbit": 420,
+     "high_orbit": 280
+    }
+   },
+   "Mercury": {
+    "sci": {
+     "landed": 460,
+     "suborbital": 155,
+     "flyby": 140,
+     "low_orbit": 260,
+     "high_orbit": 215
+    }
+   },
+   "Venus": {
+    "sci": {
+     "landed": 480,
+     "lower_atmo": 240,
+     "upper_atmo": 190,
+     "suborbital": 160,
+     "flyby": 130,
+     "low_orbit": 240,
+     "high_orbit": 195
+    }
+   },
+   "Earth": {
+    "sci": {
+     "landed": 18,
+     "lower_atmo": 25,
+     "upper_atmo": 38,
+     "suborbital": 48,
+     "flyby": 36,
+     "low_orbit": 90,
+     "high_orbit": 112
+    }
+   },
+   "Moon": {
+    "sci": {
+     "landed": 235,
+     "suborbital": 100,
+     "flyby": 72,
+     "low_orbit": 140,
+     "high_orbit": 115
+    }
+   },
+   "Near_Earth_Asteroid": {
+    "sci": {
+     "landed": 220,
+     "suborbital": 80,
+     "flyby": 65,
+     "low_orbit": 130,
+     "high_orbit": 105
+    }
+   },
+   "Mars": {
+    "sci": {
+     "landed": 340,
+     "lower_atmo": 155,
+     "upper_atmo": 125,
+     "suborbital": 130,
+     "flyby": 110,
+     "low_orbit": 210,
+     "high_orbit": 170
+    }
+   },
+   "Phobos": {
+    "sci": {
+     "landed": 240,
+     "suborbital": 90,
+     "flyby": 80,
+     "low_orbit": 145,
+     "high_orbit": 120
+    }
+   },
+   "Deimos": {
+    "sci": {
+     "landed": 240,
+     "suborbital": 90,
+     "flyby": 80,
+     "low_orbit": 145,
+     "high_orbit": 120
+    }
+   },
+   "Ceres": {
+    "sci": {
+     "landed": 400,
+     "suborbital": 145,
+     "flyby": 125,
+     "low_orbit": 230,
+     "high_orbit": 190
+    }
+   },
+   "Jupiter": {
+    "sci": {
+     "lower_atmo": 420,
+     "upper_atmo": 320,
+     "suborbital": 260,
+     "flyby": 210,
+     "low_orbit": 380,
+     "high_orbit": 300
+    }
+   },
+   "Io": {
+    "sci": {
+     "landed": 520,
+     "suborbital": 210,
+     "flyby": 175,
+     "low_orbit": 320,
+     "high_orbit": 260
+    }
+   },
+   "Europa": {
+    "sci": {
+     "landed": 560,
+     "suborbital": 220,
+     "flyby": 185,
+     "low_orbit": 340,
+     "high_orbit": 275
+    }
+   },
+   "Ganymede": {
+    "sci": {
+     "landed": 500,
+     "suborbital": 200,
+     "flyby": 170,
+     "low_orbit": 310,
+     "high_orbit": 250
+    }
+   },
+   "Callisto": {
+    "sci": {
+     "landed": 480,
+     "suborbital": 195,
+     "flyby": 165,
+     "low_orbit": 295,
+     "high_orbit": 240
+    }
+   },
+   "Saturn": {
+    "sci": {
+     "lower_atmo": 510,
+     "upper_atmo": 390,
+     "suborbital": 310,
+     "flyby": 260,
+     "low_orbit": 460,
+     "high_orbit": 360
+    }
+   },
+   "Titan": {
+    "sci": {
+     "landed": 720,
+     "lower_atmo": 350,
+     "upper_atmo": 280,
+     "suborbital": 240,
+     "flyby": 210,
+     "low_orbit": 390,
+     "high_orbit": 320
+    }
+   },
+   "Enceladus": {
+    "sci": {
+     "landed": 640,
+     "suborbital": 240,
+     "flyby": 205,
+     "low_orbit": 370,
+     "high_orbit": 300
+    }
+   },
+   "Rhea": {
+    "sci": {
+     "landed": 630,
+     "suborbital": 235,
+     "flyby": 200,
+     "low_orbit": 360,
+     "high_orbit": 295
+    }
+   },
+   "Iapetus": {
+    "sci": {
+     "landed": 650,
+     "suborbital": 245,
+     "flyby": 210,
+     "low_orbit": 375,
+     "high_orbit": 305
+    }
+   },
+   "Dione": {
+    "sci": {
+     "landed": 620,
+     "suborbital": 235,
+     "flyby": 200,
+     "low_orbit": 355,
+     "high_orbit": 290
+    }
+   },
+   "Tethys": {
+    "sci": {
+     "landed": 610,
+     "suborbital": 230,
+     "flyby": 195,
+     "low_orbit": 350,
+     "high_orbit": 285
+    }
+   },
+   "Mimas": {
+    "sci": {
+     "landed": 600,
+     "suborbital": 225,
+     "flyby": 195,
+     "low_orbit": 345,
+     "high_orbit": 280
+    }
+   },
+   "Pan": {
+    "sci": {
+     "landed": 580,
+     "suborbital": 215,
+     "flyby": 190,
+     "low_orbit": 335,
+     "high_orbit": 275
+    }
+   },
+   "Uranus": {
+    "sci": {
+     "lower_atmo": 620,
+     "upper_atmo": 480,
+     "suborbital": 370,
+     "flyby": 320,
+     "low_orbit": 560,
+     "high_orbit": 440
+    }
+   },
+   "Miranda": {
+    "sci": {
+     "landed": 740,
+     "suborbital": 275,
+     "flyby": 240,
+     "low_orbit": 420,
+     "high_orbit": 345
+    }
+   },
+   "Ariel": {
+    "sci": {
+     "landed": 760,
+     "suborbital": 280,
+     "flyby": 245,
+     "low_orbit": 430,
+     "high_orbit": 355
+    }
+   },
+   "Umbriel": {
+    "sci": {
+     "landed": 760,
+     "suborbital": 280,
+     "flyby": 245,
+     "low_orbit": 430,
+     "high_orbit": 355
+    }
+   },
+   "Titania": {
+    "sci": {
+     "landed": 790,
+     "suborbital": 290,
+     "flyby": 255,
+     "low_orbit": 445,
+     "high_orbit": 365
+    }
+   },
+   "Oberon": {
+    "sci": {
+     "landed": 780,
+     "suborbital": 285,
+     "flyby": 250,
+     "low_orbit": 440,
+     "high_orbit": 360
+    }
+   },
+   "Puck": {
+    "sci": {
+     "landed": 720,
+     "suborbital": 265,
+     "flyby": 230,
+     "low_orbit": 405,
+     "high_orbit": 335
+    }
+   },
+   "Neptune": {
+    "sci": {
+     "lower_atmo": 710,
+     "upper_atmo": 550,
+     "suborbital": 420,
+     "flyby": 370,
+     "low_orbit": 640,
+     "high_orbit": 510
+    }
+   },
+   "Triton": {
+    "sci": {
+     "landed": 920,
+     "suborbital": 335,
+     "flyby": 290,
+     "low_orbit": 520,
+     "high_orbit": 425
+    }
+   },
+   "Proteus": {
+    "sci": {
+     "landed": 840,
+     "suborbital": 305,
+     "flyby": 265,
+     "low_orbit": 470,
+     "high_orbit": 385
+    }
+   },
+   "Naiad": {
+    "sci": {
+     "landed": 820,
+     "suborbital": 295,
+     "flyby": 260,
+     "low_orbit": 455,
+     "high_orbit": 375
+    }
+   },
+   "Pluto": {
+    "sci": {
+     "landed": 1050,
+     "suborbital": 380,
+     "flyby": 330,
+     "low_orbit": 600,
+     "high_orbit": 490
+    }
+   },
+   "Charon": {
+    "sci": {
+     "landed": 980,
+     "suborbital": 355,
+     "flyby": 310,
+     "low_orbit": 560,
+     "high_orbit": 455
+    }
+   },
+   "Nix": {
+    "sci": {
+     "landed": 900,
+     "suborbital": 330,
+     "flyby": 285,
+     "low_orbit": 510,
+     "high_orbit": 415
+    }
+   },
+   "Hydra": {
+    "sci": {
+     "landed": 900,
+     "suborbital": 330,
+     "flyby": 285,
+     "low_orbit": 510,
+     "high_orbit": 415
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 9.96,
+        "y": 10.9000006
+      },
+      "o": {
+        "x": 0.005,
+        "y": 20.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 20.0,
+        "width_a": 20.0,
+        "width_b": 20.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "FFFFFFM"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.04,
+        "y": 10.9000006
+      },
+      "o": {
+        "x": 0.005,
+        "y": 20.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 20.0,
+        "width_a": 20.0,
+        "width_b": 20.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "FFFFFFM"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 10.8300018
+      },
+      "o": {
+        "x": 0.0128,
+        "y": 36.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Flat",
+        "color_a": "4D8EED"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 10.8100014
+      },
+      "o": {
+        "x": 0.02,
+        "y": 40.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 0.0099999997764825821,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Color_White_Tint",
+        "shape_tex": "Strut 3",
+        "color_a": "0EB3FF"
+      }
+    }
+  ],
+  "stages": [],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": true
+}

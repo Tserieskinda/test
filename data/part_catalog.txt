@@ -1,0 +1,359 @@
+# variantNameId | part.name | displayName | cost
+A Adapter_0_0 | A Adapter | Adapter | 0
+A Base_0_0 | A Base | Engine Base | 0
+A Bulkhead_0_0 | A Bulkhead | Adapter | 0
+A Eng Center_0_0 | A Eng Center | LR-105-5 Engine | 0
+A Eng Side_0_0 | A Eng Side | LR-89-5 Engine | 0
+A Left Cover_0_0 | A Left Cover | Cover | 0
+A Right Cover_0_0 | A Right Cover | Side Cover | 0
+A Separator_0_0 | A Separator | Stage Separator | 0
+A Tank_0_0 | A Tank | Fuel Tank | 0
+AerodynamicLift Module_0_0 | AerodynamicLift Module | AerodynamicLift Module | 0
+Albatross Engine_0_0 | Albatross Engine | Albatross B4 Engine | 45
+Animation Components AC1_0_0 | Animation Components AC1 | Animation Components AC1 | 0
+Animation Components AC10_0_0 | Animation Components AC10 | Animation Components AC10 | 0
+Animation Components AC11_0_0 | Animation Components AC11 | Animation Components AC11 | 0
+Animation Components AC12_0_0 | Animation Components AC12 | Animation Components AC12 | 0
+Animation Components AC13_0_0 | Animation Components AC13 | Animation Components AC13 | 0
+Animation Components AC14_0_0 | Animation Components AC14 | Animation Components AC14 | 0
+Animation Components AC15_0_0 | Animation Components AC15 | Animation Components AC15 | 0
+Animation Components AC16_0_0 | Animation Components AC16 | Animation Components AC16 | 0
+Animation Components AC17_0_0 | Animation Components AC17 | Animation Components AC17 | 0
+Animation Components AC18_0_0 | Animation Components AC18 | Animation Components AC18 | 0
+Animation Components AC2_0_0 | Animation Components AC2 | Animation Components AC2 | 0
+Animation Components AC3_0_0 | Animation Components AC3 | Animation Components AC3 | 0
+Animation Components AC4_0_0 | Animation Components AC4 | Animation Components AC4 | 0
+Animation Components AC5_0_0 | Animation Components AC5 | Animation Components AC5 | 0
+Animation Components AC6_0_0 | Animation Components AC6 | Animation Components AC6 | 0
+Animation Components AC7_0_0 | Animation Components AC7 | Animation Components AC7 | 0
+Animation Components AC8_0_0 | Animation Components AC8 | Animation Components AC8 | 0
+Animation Components AC9_0_0 | Animation Components AC9 | Animation Components AC9 | 0
+Astronaut Backpack Docking Port_0_0 | Astronaut Backpack Docking Port | Astronaut Docking Port (Backpack) | 0
+Astronaut Bottom Docking Port_0_0 | Astronaut Bottom Docking Port | Astronaut Docking Port (Bottom) | 0
+Astronaut_0_0 | Astronaut | Astronaut | 0
+Base Small_0_0 | Base Small | Fuel Tank | 0
+Base_0_0 | Base | Fuel Tank | 0
+Base_0_1 | Base | Fuel Tank | 0
+Base_0_2 | Base | Fuel Tank | 0
+Basilisk Booster_0_0 | Basilisk Booster | Basilisk A16 Booster | 0
+Behemoth Booster_0_0 | Behemoth Booster | Behemoth NE180 Booster | 0
+Booster Grid Fins S1 Left Fixed_0_0 | Booster Grid Fins S1 Left Fixed | Booster Grid Fins (Left) | 0
+Booster Grid Fins S1 Left_0_0 | Booster Grid Fins S1 Left | Booster Grid Fins (Left) | 0
+Booster Grid Fins S1 Right Fixed_0_0 | Booster Grid Fins S1 Right Fixed | Booster Grid Fins (Right) | 0
+Booster Grid Fins S1 Right_0_0 | Booster Grid Fins S1 Right | Booster Grid Fins (Right) | 0
+Booster Grid Fins S1 White Left Fixed_0_0 | Booster Grid Fins S1 White Left Fixed | Booster Grid Fins (Left) | 0
+Booster Grid Fins S1 White Left_0_0 | Booster Grid Fins S1 White Left | Booster Grid Fins (Left) | 0
+Booster Grid Fins S1 White Right Fixed_0_0 | Booster Grid Fins S1 White Right Fixed | Booster Grid Fins (Right) | 0
+Booster Grid Fins S1 White Right_0_0 | Booster Grid Fins S1 White Right | Booster Grid Fins (Right) | 0
+Booster Grid Fins S10 Left Fixed_0_0 | Booster Grid Fins S10 Left Fixed | Booster Grid Fins (Left) | -9
+Booster Grid Fins S10 Left_0_0 | Booster Grid Fins S10 Left | Booster Grid Fins (Left) | -9
+Booster Grid Fins S10 Right Fixed_0_0 | Booster Grid Fins S10 Right Fixed | Booster Grid Fins (Right) | -9
+Booster Grid Fins S10 Right_0_0 | Booster Grid Fins S10 Right | Booster Grid Fins (Right) | -9
+Booster Grid Fins S10 White Left Fixed_0_0 | Booster Grid Fins S10 White Left Fixed | Booster Grid Fins (Left) | -9
+Booster Grid Fins S10 White Left_0_0 | Booster Grid Fins S10 White Left | Booster Grid Fins (Left) | -9
+Booster Grid Fins S10 White Right Fixed_0_0 | Booster Grid Fins S10 White Right Fixed | Booster Grid Fins (Right) | -9
+Booster Grid Fins S10 White Right_0_0 | Booster Grid Fins S10 White Right | Booster Grid Fins (Right) | -9
+Booster Grid Fins S11 Left Fixed_0_0 | Booster Grid Fins S11 Left Fixed | Booster Grid Fins (Left) | -10
+Booster Grid Fins S11 Left_0_0 | Booster Grid Fins S11 Left | Booster Grid Fins (Left) | -10
+Booster Grid Fins S11 Right Fixed_0_0 | Booster Grid Fins S11 Right Fixed | Booster Grid Fins (Right) | -10
+Booster Grid Fins S11 Right_0_0 | Booster Grid Fins S11 Right | Booster Grid Fins (Right) | -10
+Booster Grid Fins S11 White Left Fixed_0_0 | Booster Grid Fins S11 White Left Fixed | Booster Grid Fins (Left) | -10
+Booster Grid Fins S11 White Left_0_0 | Booster Grid Fins S11 White Left | Booster Grid Fins (Left) | -10
+Booster Grid Fins S11 White Right Fixed_0_0 | Booster Grid Fins S11 White Right Fixed | Booster Grid Fins (Right) | -10
+Booster Grid Fins S11 White Right_0_0 | Booster Grid Fins S11 White Right | Booster Grid Fins (Right) | -10
+Booster Grid Fins S12 Left Fixed_0_0 | Booster Grid Fins S12 Left Fixed | Booster Grid Fins (Left) | -11
+Booster Grid Fins S12 Left_0_0 | Booster Grid Fins S12 Left | Booster Grid Fins (Left) | -11
+Booster Grid Fins S12 Right Fixed_0_0 | Booster Grid Fins S12 Right Fixed | Booster Grid Fins (Right) | -11
+Booster Grid Fins S12 Right_0_0 | Booster Grid Fins S12 Right | Booster Grid Fins (Right) | -11
+Booster Grid Fins S12 White Left Fixed_0_0 | Booster Grid Fins S12 White Left Fixed | Booster Grid Fins (Left) | -11
+Booster Grid Fins S12 White Left_0_0 | Booster Grid Fins S12 White Left | Booster Grid Fins (Left) | -11
+Booster Grid Fins S12 White Right Fixed_0_0 | Booster Grid Fins S12 White Right Fixed | Booster Grid Fins (Right) | -11
+Booster Grid Fins S12 White Right_0_0 | Booster Grid Fins S12 White Right | Booster Grid Fins (Right) | -11
+Booster Grid Fins S13 Left Fixed_0_0 | Booster Grid Fins S13 Left Fixed | Booster Grid Fins (Left) | -12
+Booster Grid Fins S13 Left_0_0 | Booster Grid Fins S13 Left | Booster Grid Fins (Left) | -12
+Booster Grid Fins S13 Right Fixed_0_0 | Booster Grid Fins S13 Right Fixed | Booster Grid Fins (Right) | -12
+Booster Grid Fins S13 Right_0_0 | Booster Grid Fins S13 Right | Booster Grid Fins (Right) | -12
+Booster Grid Fins S13 White Left Fixed_0_0 | Booster Grid Fins S13 White Left Fixed | Booster Grid Fins (Left) | -12
+Booster Grid Fins S13 White Left_0_0 | Booster Grid Fins S13 White Left | Booster Grid Fins (Left) | -12
+Booster Grid Fins S13 White Right Fixed_0_0 | Booster Grid Fins S13 White Right Fixed | Booster Grid Fins (Right) | -12
+Booster Grid Fins S13 White Right_0_0 | Booster Grid Fins S13 White Right | Booster Grid Fins (Right) | -12
+Booster Grid Fins S14 Left Fixed_0_0 | Booster Grid Fins S14 Left Fixed | Booster Grid Fins (Left) | -13
+Booster Grid Fins S14 Left_0_0 | Booster Grid Fins S14 Left | Booster Grid Fins (Left) | -13
+Booster Grid Fins S14 Right Fixed_0_0 | Booster Grid Fins S14 Right Fixed | Booster Grid Fins (Right) | -13
+Booster Grid Fins S14 Right_0_0 | Booster Grid Fins S14 Right | Booster Grid Fins (Right) | -13
+Booster Grid Fins S14 White Left Fixed_0_0 | Booster Grid Fins S14 White Left Fixed | Booster Grid Fins (Left) | -13
+Booster Grid Fins S14 White Left_0_0 | Booster Grid Fins S14 White Left | Booster Grid Fins (Left) | -13
+Booster Grid Fins S14 White Right Fixed_0_0 | Booster Grid Fins S14 White Right Fixed | Booster Grid Fins (Right) | -13
+Booster Grid Fins S14 White Right_0_0 | Booster Grid Fins S14 White Right | Booster Grid Fins (Right) | -13
+Booster Grid Fins S15 Left Fixed_0_0 | Booster Grid Fins S15 Left Fixed | Booster Grid Fins (Left) | -14
+Booster Grid Fins S15 Left_0_0 | Booster Grid Fins S15 Left | Booster Grid Fins (Left) | -14
+Booster Grid Fins S15 Right Fixed_0_0 | Booster Grid Fins S15 Right Fixed | Booster Grid Fins (Right) | -14
+Booster Grid Fins S15 Right_0_0 | Booster Grid Fins S15 Right | Booster Grid Fins (Right) | -14
+Booster Grid Fins S15 White Left Fixed_0_0 | Booster Grid Fins S15 White Left Fixed | Booster Grid Fins (Left) | -14
+Booster Grid Fins S15 White Left_0_0 | Booster Grid Fins S15 White Left | Booster Grid Fins (Left) | -14
+Booster Grid Fins S15 White Right Fixed_0_0 | Booster Grid Fins S15 White Right Fixed | Booster Grid Fins (Right) | -14
+Booster Grid Fins S15 White Right_0_0 | Booster Grid Fins S15 White Right | Booster Grid Fins (Right) | -14
+Booster Grid Fins S16 Left Fixed_0_0 | Booster Grid Fins S16 Left Fixed | Booster Grid Fins (Left) | -15
+Booster Grid Fins S16 Left_0_0 | Booster Grid Fins S16 Left | Booster Grid Fins (Left) | -15
+Booster Grid Fins S16 Right Fixed_0_0 | Booster Grid Fins S16 Right Fixed | Booster Grid Fins (Right) | -15
+Booster Grid Fins S16 Right_0_0 | Booster Grid Fins S16 Right | Booster Grid Fins (Right) | -15
+Booster Grid Fins S16 White Left Fixed_0_0 | Booster Grid Fins S16 White Left Fixed | Booster Grid Fins (Left) | -15
+Booster Grid Fins S16 White Left_0_0 | Booster Grid Fins S16 White Left | Booster Grid Fins (Left) | -15
+Booster Grid Fins S16 White Right Fixed_0_0 | Booster Grid Fins S16 White Right Fixed | Booster Grid Fins (Right) | -15
+Booster Grid Fins S16 White Right_0_0 | Booster Grid Fins S16 White Right | Booster Grid Fins (Right) | -15
+Booster Grid Fins S17 Left Fixed_0_0 | Booster Grid Fins S17 Left Fixed | Booster Grid Fins (Left) | -16
+Booster Grid Fins S17 Left_0_0 | Booster Grid Fins S17 Left | Booster Grid Fins (Left) | -16
+Booster Grid Fins S17 Right Fixed_0_0 | Booster Grid Fins S17 Right Fixed | Booster Grid Fins (Right) | -16
+Booster Grid Fins S17 Right_0_0 | Booster Grid Fins S17 Right | Booster Grid Fins (Right) | -16
+Booster Grid Fins S17 White Left Fixed_0_0 | Booster Grid Fins S17 White Left Fixed | Booster Grid Fins (Left) | -16
+Booster Grid Fins S17 White Left_0_0 | Booster Grid Fins S17 White Left | Booster Grid Fins (Left) | -16
+Booster Grid Fins S17 White Right Fixed_0_0 | Booster Grid Fins S17 White Right Fixed | Booster Grid Fins (Right) | -16
+Booster Grid Fins S17 White Right_0_0 | Booster Grid Fins S17 White Right | Booster Grid Fins (Right) | -16
+Booster Grid Fins S18 Left Fixed_0_0 | Booster Grid Fins S18 Left Fixed | Booster Grid Fins (Left) | -17
+Booster Grid Fins S18 Left_0_0 | Booster Grid Fins S18 Left | Booster Grid Fins (Left) | -17
+Booster Grid Fins S18 Right Fixed_0_0 | Booster Grid Fins S18 Right Fixed | Booster Grid Fins (Right) | -17
+Booster Grid Fins S18 Right_0_0 | Booster Grid Fins S18 Right | Booster Grid Fins (Right) | -17
+Booster Grid Fins S18 White Left Fixed_0_0 | Booster Grid Fins S18 White Left Fixed | Booster Grid Fins (Left) | -17
+Booster Grid Fins S18 White Left_0_0 | Booster Grid Fins S18 White Left | Booster Grid Fins (Left) | -17
+Booster Grid Fins S18 White Right Fixed_0_0 | Booster Grid Fins S18 White Right Fixed | Booster Grid Fins (Right) | -17
+Booster Grid Fins S18 White Right_0_0 | Booster Grid Fins S18 White Right | Booster Grid Fins (Right) | -17
+Booster Grid Fins S19 Left Fixed_0_0 | Booster Grid Fins S19 Left Fixed | Booster Grid Fins (Left) | -18
+Booster Grid Fins S19 Left_0_0 | Booster Grid Fins S19 Left | Booster Grid Fins (Left) | -18
+Booster Grid Fins S19 Right Fixed_0_0 | Booster Grid Fins S19 Right Fixed | Booster Grid Fins (Right) | -18
+Booster Grid Fins S19 Right_0_0 | Booster Grid Fins S19 Right | Booster Grid Fins (Right) | -18
+Booster Grid Fins S19 White Left Fixed_0_0 | Booster Grid Fins S19 White Left Fixed | Booster Grid Fins (Left) | -18
+Booster Grid Fins S19 White Left_0_0 | Booster Grid Fins S19 White Left | Booster Grid Fins (Left) | -18
+Booster Grid Fins S19 White Right Fixed_0_0 | Booster Grid Fins S19 White Right Fixed | Booster Grid Fins (Right) | -18
+Booster Grid Fins S19 White Right_0_0 | Booster Grid Fins S19 White Right | Booster Grid Fins (Right) | -18
+Booster Grid Fins S2 Left Fixed_0_0 | Booster Grid Fins S2 Left Fixed | Booster Grid Fins (Left) | -1
+Booster Grid Fins S2 Left_0_0 | Booster Grid Fins S2 Left | Booster Grid Fins (Left) | -1
+Booster Grid Fins S2 Right Fixed_0_0 | Booster Grid Fins S2 Right Fixed | Booster Grid Fins (Right) | -1
+Booster Grid Fins S2 Right_0_0 | Booster Grid Fins S2 Right | Booster Grid Fins (Right) | -1
+Booster Grid Fins S2 White Left Fixed_0_0 | Booster Grid Fins S2 White Left Fixed | Booster Grid Fins (Left) | -1
+Booster Grid Fins S2 White Left_0_0 | Booster Grid Fins S2 White Left | Booster Grid Fins (Left) | -1
+Booster Grid Fins S2 White Right Fixed_0_0 | Booster Grid Fins S2 White Right Fixed | Booster Grid Fins (Right) | -1
+Booster Grid Fins S2 White Right_0_0 | Booster Grid Fins S2 White Right | Booster Grid Fins (Right) | -1
+Booster Grid Fins S20 Left Fixed_0_0 | Booster Grid Fins S20 Left Fixed | Booster Grid Fins (Left) | -19
+Booster Grid Fins S20 Left_0_0 | Booster Grid Fins S20 Left | Booster Grid Fins (Left) | -19
+Booster Grid Fins S20 Right Fixed_0_0 | Booster Grid Fins S20 Right Fixed | Booster Grid Fins (Right) | -19
+Booster Grid Fins S20 Right_0_0 | Booster Grid Fins S20 Right | Booster Grid Fins (Right) | -19
+Booster Grid Fins S20 White Left Fixed_0_0 | Booster Grid Fins S20 White Left Fixed | Booster Grid Fins (Left) | -19
+Booster Grid Fins S20 White Left_0_0 | Booster Grid Fins S20 White Left | Booster Grid Fins (Left) | -19
+Booster Grid Fins S20 White Right Fixed_0_0 | Booster Grid Fins S20 White Right Fixed | Booster Grid Fins (Right) | -19
+Booster Grid Fins S20 White Right_0_0 | Booster Grid Fins S20 White Right | Booster Grid Fins (Right) | -19
+Booster Grid Fins S3 Left Fixed_0_0 | Booster Grid Fins S3 Left Fixed | Booster Grid Fins (Left) | -2
+Booster Grid Fins S3 Left_0_0 | Booster Grid Fins S3 Left | Booster Grid Fins (Left) | -2
+Booster Grid Fins S3 Right Fixed_0_0 | Booster Grid Fins S3 Right Fixed | Booster Grid Fins (Right) | -2
+Booster Grid Fins S3 Right_0_0 | Booster Grid Fins S3 Right | Booster Grid Fins (Right) | -2
+Booster Grid Fins S3 White Left Fixed_0_0 | Booster Grid Fins S3 White Left Fixed | Booster Grid Fins (Left) | -2
+Booster Grid Fins S3 White Left_0_0 | Booster Grid Fins S3 White Left | Booster Grid Fins (Left) | -2
+Booster Grid Fins S3 White Right Fixed_0_0 | Booster Grid Fins S3 White Right Fixed | Booster Grid Fins (Right) | -2
+Booster Grid Fins S3 White Right_0_0 | Booster Grid Fins S3 White Right | Booster Grid Fins (Right) | -2
+Booster Grid Fins S4 Left Fixed_0_0 | Booster Grid Fins S4 Left Fixed | Booster Grid Fins (Left) | -3
+Booster Grid Fins S4 Left_0_0 | Booster Grid Fins S4 Left | Booster Grid Fins (Left) | -3
+Booster Grid Fins S4 Right Fixed_0_0 | Booster Grid Fins S4 Right Fixed | Booster Grid Fins (Right) | -3
+Booster Grid Fins S4 Right_0_0 | Booster Grid Fins S4 Right | Booster Grid Fins (Right) | -3
+Booster Grid Fins S4 White Left Fixed_0_0 | Booster Grid Fins S4 White Left Fixed | Booster Grid Fins (Left) | -3
+Booster Grid Fins S4 White Left_0_0 | Booster Grid Fins S4 White Left | Booster Grid Fins (Left) | -3
+Booster Grid Fins S4 White Right Fixed_0_0 | Booster Grid Fins S4 White Right Fixed | Booster Grid Fins (Right) | -3
+Booster Grid Fins S4 White Right_0_0 | Booster Grid Fins S4 White Right | Booster Grid Fins (Right) | -3
+Booster Grid Fins S5 Left Fixed_0_0 | Booster Grid Fins S5 Left Fixed | Booster Grid Fins (Left) | -4
+Booster Grid Fins S5 Left_0_0 | Booster Grid Fins S5 Left | Booster Grid Fins (Left) | -4
+Booster Grid Fins S5 Right Fixed_0_0 | Booster Grid Fins S5 Right Fixed | Booster Grid Fins (Right) | -4
+Booster Grid Fins S5 Right_0_0 | Booster Grid Fins S5 Right | Booster Grid Fins (Right) | -4
+Booster Grid Fins S5 White Left Fixed_0_0 | Booster Grid Fins S5 White Left Fixed | Booster Grid Fins (Left) | -4
+Booster Grid Fins S5 White Left_0_0 | Booster Grid Fins S5 White Left | Booster Grid Fins (Left) | -4
+Booster Grid Fins S5 White Right Fixed_0_0 | Booster Grid Fins S5 White Right Fixed | Booster Grid Fins (Right) | -4
+Booster Grid Fins S5 White Right_0_0 | Booster Grid Fins S5 White Right | Booster Grid Fins (Right) | -4
+Booster Grid Fins S6 Left Fixed_0_0 | Booster Grid Fins S6 Left Fixed | Booster Grid Fins (Left) | -5
+Booster Grid Fins S6 Left_0_0 | Booster Grid Fins S6 Left | Booster Grid Fins (Left) | -5
+Booster Grid Fins S6 Right Fixed_0_0 | Booster Grid Fins S6 Right Fixed | Booster Grid Fins (Right) | -5
+Booster Grid Fins S6 Right_0_0 | Booster Grid Fins S6 Right | Booster Grid Fins (Right) | -5
+Booster Grid Fins S6 White Left Fixed_0_0 | Booster Grid Fins S6 White Left Fixed | Booster Grid Fins (Left) | -5
+Booster Grid Fins S6 White Left_0_0 | Booster Grid Fins S6 White Left | Booster Grid Fins (Left) | -5
+Booster Grid Fins S6 White Right Fixed_0_0 | Booster Grid Fins S6 White Right Fixed | Booster Grid Fins (Right) | -5
+Booster Grid Fins S6 White Right_0_0 | Booster Grid Fins S6 White Right | Booster Grid Fins (Right) | -5
+Booster Grid Fins S7 Left Fixed_0_0 | Booster Grid Fins S7 Left Fixed | Booster Grid Fins (Left) | -6
+Booster Grid Fins S7 Left_0_0 | Booster Grid Fins S7 Left | Booster Grid Fins (Left) | -6
+Booster Grid Fins S7 Right Fixed_0_0 | Booster Grid Fins S7 Right Fixed | Booster Grid Fins (Right) | -6
+Booster Grid Fins S7 Right_0_0 | Booster Grid Fins S7 Right | Booster Grid Fins (Right) | -6
+Booster Grid Fins S7 White Left Fixed_0_0 | Booster Grid Fins S7 White Left Fixed | Booster Grid Fins (Left) | -6
+Booster Grid Fins S7 White Left_0_0 | Booster Grid Fins S7 White Left | Booster Grid Fins (Left) | -6
+Booster Grid Fins S7 White Right Fixed_0_0 | Booster Grid Fins S7 White Right Fixed | Booster Grid Fins (Right) | -6
+Booster Grid Fins S7 White Right_0_0 | Booster Grid Fins S7 White Right | Booster Grid Fins (Right) | -6
+Booster Grid Fins S8 Left Fixed_0_0 | Booster Grid Fins S8 Left Fixed | Booster Grid Fins (Left) | -7
+Booster Grid Fins S8 Left_0_0 | Booster Grid Fins S8 Left | Booster Grid Fins (Left) | -7
+Booster Grid Fins S8 Right Fixed_0_0 | Booster Grid Fins S8 Right Fixed | Booster Grid Fins (Right) | -7
+Booster Grid Fins S8 Right_0_0 | Booster Grid Fins S8 Right | Booster Grid Fins (Right) | -7
+Booster Grid Fins S8 White Left Fixed_0_0 | Booster Grid Fins S8 White Left Fixed | Booster Grid Fins (Left) | -7
+Booster Grid Fins S8 White Left_0_0 | Booster Grid Fins S8 White Left | Booster Grid Fins (Left) | -7
+Booster Grid Fins S8 White Right Fixed_0_0 | Booster Grid Fins S8 White Right Fixed | Booster Grid Fins (Right) | -7
+Booster Grid Fins S8 White Right_0_0 | Booster Grid Fins S8 White Right | Booster Grid Fins (Right) | -7
+Booster Grid Fins S9 Left Fixed_0_0 | Booster Grid Fins S9 Left Fixed | Booster Grid Fins (Left) | -8
+Booster Grid Fins S9 Left_0_0 | Booster Grid Fins S9 Left | Booster Grid Fins (Left) | -8
+Booster Grid Fins S9 Right Fixed_0_0 | Booster Grid Fins S9 Right Fixed | Booster Grid Fins (Right) | -8
+Booster Grid Fins S9 Right_0_0 | Booster Grid Fins S9 Right | Booster Grid Fins (Right) | -8
+Booster Grid Fins S9 White Left Fixed_0_0 | Booster Grid Fins S9 White Left Fixed | Booster Grid Fins (Left) | -8
+Booster Grid Fins S9 White Left_0_0 | Booster Grid Fins S9 White Left | Booster Grid Fins (Left) | -8
+Booster Grid Fins S9 White Right Fixed_0_0 | Booster Grid Fins S9 White Right Fixed | Booster Grid Fins (Right) | -8
+Booster Grid Fins S9 White Right_0_0 | Booster Grid Fins S9 White Right | Booster Grid Fins (Right) | -8
+Booster Tut 1_0_0 | Booster Tut 1 | Solid Rocket Booster | 0
+Booster Tut 3_0_0 | Booster Tut 3 | Solid Rocket Booster | 20
+Buoyancy Device_0_0 | Buoyancy Device | Buoyancy Device | 0
+Capsule_0_0 | Capsule | Capsule | 0
+Centaur Booster_0_0 | Centaur Booster | Centaur A48 Booster | 0
+Centroid Modifier_0_0 | Centroid Modifier | Centroid Modifier | 0
+Cerberus Engine_0_0 | Cerberus Engine | Cerberus R18 Engine | 45
+Chimera Booster_0_0 | Chimera Booster | Chimera A96 Booster | 0
+Cone Round_0_0 | Cone Round | Aerodynamic Nose Cone | 0
+Cone Round_0_1 | Cone Round | Aerodynamic Nose Cone | 0
+Cone Side_0_0 | Cone Side | Aerodynamic Nose Cone | 0
+Cone Side_0_1 | Cone Side | Aerodynamic Nose Cone | 0
+Cone Side_0_2 | Cone Side | Aerodynamic Nose Cone | 0
+Cone Small Side_0_0 | Cone Small Side | Aerodynamic Nose Cone | 0
+Cone Small_0_0 | Cone Small | Aerodynamic Nose Cone | 0
+Cone_0_0 | Cone | Aerodynamic Nose Cone | 0
+Cone_0_1 | Cone | Aerodynamic Nose Cone | 0
+Cone_0_2 | Cone | Aerodynamic Nose Cone | 0
+Cone_0_3 | Cone | Aerodynamic Nose Cone | 0
+Connection Module_0_0 | Connection Module | Connection Module | 0
+Cutting Module_0_0 | Cutting Module | Cutting Module | 0
+Docking Port_0_0 | Docking Port | Docking Port | 0
+Docking Port_0_1 | Docking Port | Docking Port | 0
+Docking Port_0_2 | Docking Port | Docking Port | 0
+Double Valiant Engine_0_0 | Double Valiant Engine | Valiant BW Engine | 45
+Engine Frontier_0_0 | Engine Frontier |  | 0
+Engine Hawk_0_0 | Engine Hawk | Hawk 1D Engine | 45
+Engine Kolibri_0_0 | Engine Kolibri | Kolibri RF9 Engine | 1
+Engine Peregrine_0_0 | Engine Peregrine |  | 15
+Engine Titan_0_0 | Engine Titan | Titan S1B Engine | 0
+Engine Valiant_0_0 | Engine Valiant |  | 50
+Fairing Cone Round_0_0 | Fairing Cone Round | Fairing | 0
+Fairing Cone Round_0_1 | Fairing Cone Round | Fairing | 0
+Fairing Cone Round_0_2 | Fairing Cone Round | Fairing | 0
+Fairing Cone Round_0_3 | Fairing Cone Round | Fairing | 0
+Fairing Cone Round_0_4 | Fairing Cone Round | Fairing | 0
+Fairing Cone Round_0_5 | Fairing Cone Round | Fairing | 0
+Fairing Cone_0_0 | Fairing Cone | Fairing | 0
+Fairing Cone_0_1 | Fairing Cone | Fairing | 0
+Fairing_0_0 | Fairing | Fairing | 0
+Fairing_0_1 | Fairing | Fairing | 0
+Fairing_0_2 | Fairing | Fairing | 0
+Fairing_0_3 | Fairing | Fairing | 0
+Fairing_0_4 | Fairing | Fairing | 0
+Fairing_1_0 | Fairing | Fairing | 0
+Fairing_1_1 | Fairing | Fairing | 0
+Fairing_1_10 | Fairing | Fairing | 0
+Fairing_1_11 | Fairing | Fairing | 0
+Fairing_1_2 | Fairing | Fairing | 0
+Fairing_1_3 | Fairing | Fairing | 0
+Fairing_1_4 | Fairing | Fairing | 0
+Fairing_1_5 | Fairing | Fairing | 0
+Fairing_1_6 | Fairing | Fairing | 0
+Fairing_1_7 | Fairing | Fairing | 0
+Fairing_1_8 | Fairing | Fairing | 0
+Fairing_1_9 | Fairing | Fairing | 0
+Flap Control Module_0_0 | Flap Control Module | Flap Control Module | 0
+Frontier Engine Module_0_0 | Frontier Engine Module | Plume HUR Module (Frontier) | 0
+Frontier Engine_0_0 | Frontier Engine | Frontier P2 Engine | 0
+Fuel Tank_0_0 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_0_1 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_0_2 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_0_3 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_1_0 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_1_1 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_1_2 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_1_3 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_1_4 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_2_0 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_2_1 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_2_2 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_2_3 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_2_4 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_3_0 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_3_1 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_3_2 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_3_3 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_3_4 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_4_0 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_4_1 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_4_2 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_4_3 | Fuel Tank | Fuel Tank | 0
+Fuel Tank_4_4 | Fuel Tank | Fuel Tank | 0
+Gargantua Booster_0_0 | Gargantua Booster | Gargantua NE432 Booster | 0
+Glass Structural 2 No-Build Collision_0_0 | Glass Structural 2 No-Build Collision | Glass Structural Hollow | 0
+Glass Structural 2_0_0 | Glass Structural 2 | Glass Structural Hollow No-Build Collision | 0
+Glass Structural 3 No-Build Collision_0_0 | Glass Structural 3 No-Build Collision | Glass Structural No-Build Collision | 0
+Glass Structural 3_0_0 | Glass Structural 3 | Glass Structural | 0
+Glass Structural 4 No-Build Collision_0_0 | Glass Structural 4 No-Build Collision | Glass Structural Hollow No-Build Collision | 0
+Glass Structural 4_0_0 | Glass Structural 4 | Glass Structural Hollow | 0
+Glass Structural 5 No-Build Collision_0_0 | Glass Structural 5 No-Build Collision | Glass Structural Hollow No-Build Collision | 0
+Glass Structural 5_0_0 | Glass Structural 5 | Glass Structural Hollow | 0
+Glass Structural No-Build Collision_0_0 | Glass Structural No-Build Collision | Glass Structural (No-Build Collision) | 0
+Glass Structural_0_0 | Glass Structural | Glass Structural | 0
+Harrier Engine_0_0 | Harrier Engine | Harrier L8 Engine | 0
+Hawk Engine Module_0_0 | Hawk Engine Module | Plume HUR Module (Hawk) | 0
+Heat Shield Hollow_0_0 | Heat Shield Hollow | Heat Shield | 0
+Heat Shield Hollow_0_1 | Heat Shield Hollow | Heat Shield | 0
+Heat Shield Hollow_0_2 | Heat Shield Hollow | Heat Shield | 0
+Heat Shield_0_0 | Heat Shield | Heat Shield | 10
+Heat Shield_0_1 | Heat Shield | Heat Shield | 0
+Heat Shield_0_2 | Heat Shield | Heat Shield | 0
+Heat Shield_0_3 | Heat Shield | Heat Shield | 0
+Heat Shield_0_4 | Heat Shield | Heat Shield | 0
+High Rendering Queue Module_0_0 | High Rendering Queue Module | Decal Module | 0
+Hornet Engine_0_0 | Hornet Engine | Hornet RTD Engine | 45
+Kinglet Engine_0_0 | Kinglet Engine | Kinglet K5 Engine | 45
+Landing Leg Big_0_0 | Landing Leg Big | Landing Leg | 0
+Landing Leg_0_0 | Landing Leg | Landing Leg | 0
+Manticore Booster_0_0 | Manticore Booster | Manticore A24 Booster | 0
+Martin Engine_0_0 | Martin Engine | Martin LM Engine | 45
+Mass Modifier_0_0 | Mass Modifier | Mass Modifier | 0
+Minotaur Booster_0_0 | Minotaur Booster | Minotaur A32 Booster | 0
+Osprey Engine_0_0 | Osprey Engine | Osprey RD2 Engine | 45
+Parachute Side_0_0 | Parachute Side | Parachute | 0
+Parachute_0_0 | Parachute | Parachute | 0
+Particle Module Directional_0_0 | Particle Module Directional | Engine Wake Module (Directional) | 0
+Particle Module velocity vector_0_0 | Particle Module velocity vector | Engine Wake Module (Velocity Vector) | 0
+Pegasus Booster_0_0 | Pegasus Booster | Pegasus A8 Booster | 0
+Placeholder ION_0_0 | Placeholder ION | Ion Engine | 1
+Probe_0_0 | Probe | Probe | 0
+Python Booster_0_0 | Python Booster | Python S2 Booster | 0
+R Engine_0_0 | R Engine | A-7 Engine | 0
+R Fuselage_0_0 | R Fuselage | Fuselage | 0
+R Separator_0_0 | R Separator | Stage Separator | 0
+R Tank_0_0 | R Tank | Fuel Tank | 0
+RA Capsule_0_0 | RA Capsule | Capsule | 0
+RA LES_0_0 | RA LES | Launch Escape System | 0
+RA Retro_0_0 | RA Retro | Retro Pack | 0
+RCS Block V2_0_0 | RCS Block V2 | RCS_Block_V2 | 1
+RCS Block_0_0 | RCS Block | RCS_Block | 1
+RCS V2_0_0 | RCS V2 | RCS Thruster | 1
+RCS_0_0 | RCS | RCS Thruster | 1
+Separator_0_0 | Separator | Stage Separator | 0
+Separator_0_1 | Separator | Stage Separator | 0
+Separator_0_2 | Separator | Stage Separator | 0
+Separator_0_3 | Separator | Stage Separator | 0
+Separator_0_4 | Separator | Stage Separator | 0
+Side Fuselage_0_0 | Side Fuselage | Aerodynamic Fuselage | 0
+Side Fuselage_0_1 | Side Fuselage | Aerodynamic Fuselage | 0
+Side Separator_0_0 | Side Separator | Side Separator | 5
+Solar Array 2_0_0 | Solar Array 2 | Solar Panel | 0
+Solar Array 3_0_0 | Solar Array 3 | Solar Panel | 0
+Sparrow Engine_0_0 | Sparrow Engine | Sparrow SX Engine | 45
+Strut 2_0_0 | Strut 2 | Structural Part | 0
+Strut 2_0_1 | Strut 2 | Structural Part | 0
+Strut 2_0_2 | Strut 2 | Structural Part | 0
+Strut 2_0_3 | Strut 2 | Structural Part | 0
+Strut_0_0 | Strut | Structural Part | 0
+Strut_0_1 | Strut | Structural Part | 0
+Strut_0_2 | Strut | Structural Part | 0
+Strut_0_3 | Strut | Structural Part | 0
+Strut_0_4 | Strut | Structural Part | 0
+Thermal Module_0_0 | Thermal Module | Thermal Module | 0
+Titan Engine Module_0_0 | Titan Engine Module | Plume HUR Module (Titan) | 0
+Titan Engine_0_0 | Titan Engine | Titan S1B Engine | 45
+Valiant Engine Module_0_0 | Valiant Engine Module | Plume HUR Module (Valiant) | 0
+Valiant Engine_0_0 | Valiant Engine | Valiant BV Engine | 45
+Wheel Big_0_0 | Wheel Big | Rover Wheel | 0
+Wheel Medium_0_0 | Wheel Medium | Rover Wheel | 0

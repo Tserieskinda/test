@@ -1,0 +1,65 @@
+{
+  "center": 10.0,
+  "parts": [
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 14.5
+      },
+      "o": {
+        "x": 0.1,
+        "y": -5.0,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 10.0,
+        "width_a": 10.0,
+        "width_b": 10.0,
+        "height": 0.10000000149011612,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Pattern_Cone_Tint",
+        "shape_tex": "Strut 3"
+      }
+    },
+    {
+      "n": "Fuel Tank",
+      "p": {
+        "x": 10.0,
+        "y": 14.4800005
+      },
+      "o": {
+        "x": 0.064,
+        "y": -4.6,
+        "z": 0.0
+      },
+      "t": "-Infinity",
+      "N": {
+        "width_original": 15.0,
+        "width_a": 15.0,
+        "width_b": 15.0,
+        "height": 0.10000000149011612,
+        "fuel_percent": 0.0
+      },
+      "T": {
+        "color_tex": "Pattern_Cone_Tint",
+        "shape_tex": "Flat"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 1,
+      "partIndexes": []
+    }
+  ],
+  "rotation": 0.0,
+  "offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "interiorView": false
+}

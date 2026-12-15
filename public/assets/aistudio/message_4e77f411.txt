@@ -1,0 +1,137 @@
+[20:24:00] ERROR: Failed to load mod in folder: MorePartsMod-master.
+Error:System.IO.FileNotFoundException: Could not find file "D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\MorePartsMod-master\MorePartsMod-master.dll"
+File name: 'D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\MorePartsMod-master\MorePartsMod-master.dll'
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int)
+  at System.IO.File.ReadAllBytes (System.String path) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at DefaultFile.ReadBytes () [0x00006] in <133b5a889e8148e4960cfa474c45e842>:0 
+  at ModLoader.Loader.LoadModList () [0x00094] in <ea16e52dcece4ad997e0eac75219753f>:0 
+[20:24:00] ERROR: Failed to load mod in folder: Part-Text-Mod-SFS-main.
+Error:System.IO.FileNotFoundException: Could not find file "D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\Part-Text-Mod-SFS-main\Part-Text-Mod-SFS-main.dll"
+File name: 'D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\Part-Text-Mod-SFS-main\Part-Text-Mod-SFS-main.dll'
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int)
+  at System.IO.File.ReadAllBytes (System.String path) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at DefaultFile.ReadBytes () [0x00006] in <133b5a889e8148e4960cfa474c45e842>:0 
+  at ModLoader.Loader.LoadModList () [0x00094] in <ea16e52dcece4ad997e0eac75219753f>:0 
+[20:24:00] ERROR: Failed to load mod in folder: SFS-DeltaV-calculator-main.
+Error:System.IO.FileNotFoundException: Could not find file "D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\SFS-DeltaV-calculator-main\SFS-DeltaV-calculator-main.dll"
+File name: 'D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game\Mods\SFS-DeltaV-calculator-main\SFS-DeltaV-calculator-main.dll'
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int)
+  at System.IO.File.ReadAllBytes (System.String path) [0x00000] in <4ae50e093b6e42d3b4ec42b8ca793dac>:0 
+  at DefaultFile.ReadBytes () [0x00006] in <133b5a889e8148e4960cfa474c45e842>:0 
+  at ModLoader.Loader.LoadModList () [0x00094] in <ea16e52dcece4ad997e0eac75219753f>:0 
+[20:24:01] LOG: [CareerMode] Early_Load
+[20:24:01] WARNING: [CareerMode] Missing D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods\CareerMode (1)\Data\career_tech_tree.json; using the built-in default tree. Copy the Data folder next to the DLL to customise it.
+
+[20:24:01] LOG: [CareerMode] Loaded 63 tree elements, 117 priced parts, economy=Realistic
+[20:24:01] LOG: [CareerMode] Using built-in part_aliases.json (copy Data/part_aliases.json next to DLL to customise).
+[20:24:01] LOG: [CareerMode] Loaded 60 part alias rules.
+[20:24:01] LOG: [CareerMode] ChargeLaunchCost hooked BuildManager.<Launch>g__Launch_2|34_5
+[20:24:01] LOG: [CareerMode] Harmony initialized: 41 patch classes applied, 0 skipped.
+[20:24:01] EXCEPTION: NullReferenceException: Object reference not set to an instance of an object
+SFS.WorldBase.WorldBaseManager.get_IsCareer () (at <ea16e52dcece4ad997e0eac75219753f>:0)
+CareerMode.Patches.TechTreePatches+ResourcesLoaderAwake.Postfix () (at <6e33517efb4e49a89db1132a011f55a2>:0)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition.DMD<DMD<>?1212729634::ResourcesLoader::Awake>(ResourcesLoader)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition.SyncProxy<System.Void ResourcesLoader:Awake()>(ResourcesLoader)
+
+[20:24:01] LOG: [CareerMode] Added Career button to Create World menu (index 2).
+[20:24:01] LOG: Loaded UI Tools
+[20:24:01] LOG: [CareerMode] Load
+[20:24:01] LOG: Loaded Realistic Career Mode
+[20:24:01] LOG: Loaded ΔV calculator
+[20:24:01] LOG: Loaded Part Text
+[20:24:01] LOG: Loading asset packs from: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets
+[20:24:01] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\3D.Grid.Fins.pack
+[20:24:01] WARNING: Database URL not set in the Firebase config.
+
+[20:24:02] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\BR-Apollo_v1.3.pack
+[20:24:03] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\GWTM.Beta.pack
+[20:24:03] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Phoenix.PAS.V4.0.pack
+[20:24:04] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Prime Aerospace Starship Pack 1.6 (2).pack
+[20:24:04] ERROR: The AssetBundle 'Memory' can't be loaded because another AssetBundle with the same files is already loaded.
+[20:24:04] ERROR: System.NullReferenceException: Object reference not set to an instance of an object
+  at SFS.Parts.CustomAssetsPacksLoader.LoadAssetPacks () [0x004a7] in <ea16e52dcece4ad997e0eac75219753f>:0 
+[20:24:04] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Procedural Parts (Old Parts, Maintenance has ceased.).pack
+[20:24:04] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Procedural Parts.pack
+[20:24:05] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Procedural.Engines.pack
+[20:24:06] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Procedural.Parts.v1.4.5.zip
+[20:24:08] EXCEPTION: JsonReaderException: Unexpected character encountered while parsing value: P. Path '', line 0, position 0.
+Newtonsoft.Json.JsonTextReader.ParseValue () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonTextReader.Read () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadAndMoveToContent () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadForType (Newtonsoft.Json.Serialization.JsonContract contract, System.Boolean hasConverter) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType, System.Boolean checkAdditionalContent) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.DeserializeInternal (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject (System.String value, System.Type type, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+SFS.Parts.CustomAssetsPacksLoader+<>c__DisplayClass0_0.<LoadAssetPacks>b__3 () (at <ea16e52dcece4ad997e0eac75219753f>:0)
+UnityEngine.Debug:LogException(Exception)
+SFS.Parts.<>c__DisplayClass0_0:<LoadAssetPacks>b__3()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`2:Run()
+Cysharp.Threading.Tasks.Awaiter:Callback(Object)
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+[20:24:08] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Rockstar-Games-Launcher.exe
+[20:24:13] EXCEPTION: JsonReaderException: Unexpected character encountered while parsing value: M. Path '', line 0, position 0.
+Newtonsoft.Json.JsonTextReader.ParseValue () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonTextReader.Read () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadAndMoveToContent () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadForType (Newtonsoft.Json.Serialization.JsonContract contract, System.Boolean hasConverter) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType, System.Boolean checkAdditionalContent) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.DeserializeInternal (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject (System.String value, System.Type type, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+SFS.Parts.CustomAssetsPacksLoader+<>c__DisplayClass0_0.<LoadAssetPacks>b__3 () (at <ea16e52dcece4ad997e0eac75219753f>:0)
+UnityEngine.Debug:LogException(Exception)
+SFS.Parts.<>c__DisplayClass0_0:<LoadAssetPacks>b__3()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`2:Run()
+Cysharp.Threading.Tasks.Awaiter:Callback(Object)
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+[20:24:13] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Starship.Style.Fuel.Frost.zip
+[20:24:13] EXCEPTION: JsonReaderException: Unexpected character encountered while parsing value: P. Path '', line 0, position 0.
+Newtonsoft.Json.JsonTextReader.ParseValue () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonTextReader.Read () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadAndMoveToContent () (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonReader.ReadForType (Newtonsoft.Json.Serialization.JsonContract contract, System.Boolean hasConverter) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType, System.Boolean checkAdditionalContent) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.DeserializeInternal (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonSerializer.Deserialize (Newtonsoft.Json.JsonReader reader, System.Type objectType) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject (System.String value, System.Type type, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value, Newtonsoft.Json.JsonSerializerSettings settings) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+Newtonsoft.Json.JsonConvert.DeserializeObject[T] (System.String value) (at <29e3dfd7379d434ca9881f8263fe42fe>:0)
+SFS.Parts.CustomAssetsPacksLoader+<>c__DisplayClass0_0.<LoadAssetPacks>b__3 () (at <ea16e52dcece4ad997e0eac75219753f>:0)
+UnityEngine.Debug:LogException(Exception)
+SFS.Parts.<>c__DisplayClass0_0:<LoadAssetPacks>b__3()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`2:Run()
+Cysharp.Threading.Tasks.Awaiter:Callback(Object)
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+[20:24:13] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Streamline.Landing.Legs (1).pack
+[20:24:14] LOG: Try load asset pack: D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods/Custom_Assets/Parts\Streamline.Landing.Legs.pack
+[20:24:14] ERROR: The AssetBundle 'Memory' can't be loaded because another AssetBundle with the same files is already loaded.
+[20:24:14] ERROR: System.NullReferenceException: Object reference not set to an instance of an object
+  at SFS.Parts.CustomAssetsPacksLoader.LoadAssetPacks () [0x004a7] in <ea16e52dcece4ad997e0eac75219753f>:0 
+[20:24:22] LOG: [CareerMode] Career state loaded: funds=891.89, parts=0, upgrades=41
+[20:24:22] LOG: [CareerMode] Hub scene loaded
+[20:24:22] LOG: [CareerMode] Wrote 591 part variants to D:\e\steamapps\common\Spaceflight Simulator\Spaceflight Simulator Game/Mods\CareerMode (1)\Data\part_catalog.txt
+[20:26:20] LOG: [CareerMode] Career state loaded: funds=891.89, parts=0, upgrades=41
+[20:26:20] LOG: [CareerMode] World scene loaded
+[20:26:20] EXCEPTION: MissingFieldException: Field not found: SFS.Variables.Float_Reference SFS.Parts.Modules.BoosterModule.fuelPercent Due to: Could not find field in class
+DeltaV_Calculator.DeltaV_Simulator.CalculateDV (SFS.World.Rocket rocket) (at <788a8d349f6640b5ae73803558be3ad7>:0)
+DeltaV_Calculator.DeltaV_UI.Update () (at <788a8d349f6640b5ae73803558be3ad7>:0)
+
+[20:26:22] LOG: [CareerMode] Career state loaded: funds=891.89, parts=0, upgrades=41
+[20:26:22] LOG: [CareerMode] Hub scene loaded

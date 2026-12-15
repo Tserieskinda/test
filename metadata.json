@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix SFS 1.7 Career Mode Workbench",
+  "description": "Modding workbench for Spaceflight Simulator 1.7 Career Mode: inspect the pan-and-zoom tech tree, edit part variant aliases, review Harmony patches, and export the Rider C# project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
